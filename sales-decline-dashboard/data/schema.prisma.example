@@ -1,0 +1,130 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Region {
+  regionId String @id @map("region_id")
+  region String
+  customers Customer[]
+  dailyTargets DailyTarget[]
+  @@map("regions")
+}
+
+model Channel {
+  channelId String @id @map("channel_id")
+  channel String
+  orders Order[]
+  @@map("channels")
+}
+
+model Product {
+  productId String @id @map("product_id")
+  productName String @map("product_name")
+  category String
+  productTier String @map("product_tier")
+  unitPrice Int @map("unit_price")
+  unitCost Int @map("unit_cost")
+  orderLines OrderLine[]
+  @@map("products")
+}
+
+model Promotion {
+  promotionId String? @id @map("promotion_id")
+  discountReason String @map("discount_reason")
+  orderLines OrderLine[]
+  @@map("promotions")
+}
+
+model Customer {
+  customerId String @id @map("customer_id")
+  segment String
+  regionId String @map("region_id")
+  state String
+  city String
+  region Region @relation(fields: [regionId], references: [regionId])
+  orders Order[]
+  @@index([regionId])
+  @@map("customers")
+}
+
+model Order {
+  orderId String @id @map("order_id")
+  orderDate DateTime @db.Date @map("order_date")
+  invoiceDate DateTime? @db.Date @map("invoice_date")
+  orderStatus String @map("order_status")
+  customerId String @map("customer_id")
+  channelId String @map("channel_id")
+  storeId String @map("store_id")
+  salespersonId String @map("salesperson_id")
+  paymentMethod String @map("payment_method")
+  customer Customer @relation(fields: [customerId], references: [customerId])
+  channel Channel @relation(fields: [channelId], references: [channelId])
+  orderLines OrderLine[]
+  @@index([customerId])
+  @@index([channelId])
+  @@index([invoiceDate])
+  @@map("orders")
+}
+
+model OrderLine {
+  orderLineId String @id @map("order_line_id")
+  orderId String @map("order_id")
+  productId String @map("product_id")
+  quantity Int
+  promotionId String? @map("promotion_id")
+  listAmount Int @map("list_amount")
+  discountAmount Int @map("discount_amount")
+  paymentStatus String @map("payment_status")
+  costAmount Int @map("cost_amount")
+  netSales Int @map("net_sales")
+  order Order @relation(fields: [orderId], references: [orderId])
+  product Product @relation(fields: [productId], references: [productId])
+  promotion Promotion? @relation(fields: [promotionId], references: [promotionId])
+  refunds OrderReturn[]
+  @@index([orderId])
+  @@index([productId])
+  @@index([promotionId])
+  @@map("order_lines")
+}
+
+model OrderReturn {
+  returnId String @id @map("return_id")
+  orderLineId String @map("order_line_id")
+  returnDate DateTime @db.Date @map("return_date")
+  returnReason String @map("return_reason")
+  returnedQuantity Int @map("returned_quantity")
+  returnAmount Int @map("return_amount")
+  orderLine OrderLine @relation(fields: [orderLineId], references: [orderLineId])
+  @@index([orderLineId])
+  @@map("returns")
+}
+
+model DailyTarget {
+  salesDate DateTime @db.Date @map("sales_date")
+  regionId String @map("region_id")
+  targetInr Int @map("target_inr")
+  region Region @relation(fields: [regionId], references: [regionId])
+  @@id([salesDate, regionId])
+  @@index([regionId])
+  @@map("daily_targets")
+}
+
+model Action {
+  actionId String @id @map("action_id")
+  period String
+  cause String
+  confidence String
+  evidenceOrTest String @map("evidence_or_test")
+  action String
+  owner String
+  expectedRecoveryInr Int @map("expected_recovery_inr")
+  dueDate DateTime @db.Date @map("due_date")
+  status String
+  @@map("actions")
+}
+

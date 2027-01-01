@@ -1,0 +1,16 @@
+action_id,period,cause,confidence,evidence_or_test,action,owner,expected_recovery_inr,due_date,status
+A01,2026Q3,Lost customers,Confirmed,260 previous IDs have no completed Q3 purchase. Reason for leaving unknown.,Contact lost accounts,Asha,787676,2026-12-29,Open
+A02,2026Q3,Extra discounts,Confirmed,Compare discounts for retained customers only,Review high markdowns,Dev,84166,2026-12-23,In progress
+A03,2026Q3,Returns,Needs checking,Inspect damaged returns by product and check dispatch logs,Audit packaging,Tara,15000,2027-01-04,Open
+A04,2026Q3,Product mix,Likely,Compare units by tier and survey repeat buyers,Test premium bundles,Kiran,35000,2026-12-29,Open
+A05,2026Q3,Purchase frequency,Needs checking,Compare distinct completed orders per retained ID,Review repeat orders,Neha,20000,2026-12-20,Closed
+A06,2026Q1,Lost customers,Needs checking,Historical demo task. Review archived orders.,Contact lost accounts,Asha,10000,2026-05-15,Closed
+A07,2026Q1,Extra discounts,Needs checking,Historical demo task. Review archived orders.,Review high markdowns,Dev,11150,2026-05-15,Closed
+A08,2026Q1,Returns,Needs checking,Historical demo task. Review archived orders.,Audit packaging,Tara,12300,2026-05-15,Closed
+A09,2026Q1,Product mix,Needs checking,Historical demo task. Review archived orders.,Test premium bundles,Kiran,13450,2026-05-15,Closed
+A10,2026Q1,Purchase frequency,Needs checking,Historical demo task. Review archived orders.,Review repeat orders,Neha,14600,2026-05-15,Closed
+A11,2026Q2,Lost customers,Needs checking,Historical demo task. Review archived orders.,Contact lost accounts,Asha,15750,2026-08-20,Closed
+A12,2026Q2,Extra discounts,Needs checking,Historical demo task. Review archived orders.,Review high markdowns,Dev,16900,2026-08-20,Closed
+A13,2026Q2,Returns,Needs checking,Historical demo task. Review archived orders.,Audit packaging,Tara,18050,2026-08-20,Closed
+A14,2026Q2,Product mix,Needs checking,Historical demo task. Review archived orders.,Test premium bundles,Kiran,19200,2026-08-20,Closed
+A15,2026Q2,Purchase frequency,Needs checking,Historical demo task. Review archived orders.,Review repeat orders,Neha,20350,2026-08-20,Closed

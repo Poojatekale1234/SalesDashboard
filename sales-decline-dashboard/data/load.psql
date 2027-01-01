@@ -1,0 +1,31 @@
+\set ON_ERROR_STOP on
+BEGIN;
+SET LOCAL DateStyle TO 'ISO, YMD';
+\copy public.regions (region_id, region) FROM 'data/tables/regions.csv' WITH (FORMAT csv, HEADER true)
+\copy public.channels (channel_id, channel) FROM 'data/tables/channels.csv' WITH (FORMAT csv, HEADER true)
+\copy public.products (product_id, product_name, category, product_tier, unit_price, unit_cost) FROM 'data/tables/products.csv' WITH (FORMAT csv, HEADER true)
+\copy public.promotions (promotion_id, discount_reason) FROM 'data/tables/promotions.csv' WITH (FORMAT csv, HEADER true)
+\copy public.customers (customer_id, segment, region_id, state, city) FROM 'data/tables/customers.csv' WITH (FORMAT csv, HEADER true)
+\copy public.orders (order_id, order_date, invoice_date, order_status, customer_id, channel_id, store_id, salesperson_id, payment_method) FROM 'data/tables/orders.csv' WITH (FORMAT csv, HEADER true)
+\copy public.order_lines (order_line_id, order_id, product_id, quantity, promotion_id, list_amount, discount_amount, payment_status, cost_amount, net_sales) FROM 'data/tables/order_lines.csv' WITH (FORMAT csv, HEADER true)
+\copy public.returns (return_id, order_line_id, return_date, return_reason, returned_quantity, return_amount) FROM 'data/tables/returns.csv' WITH (FORMAT csv, HEADER true)
+\copy public.daily_targets (sales_date, region_id, target_inr) FROM 'data/seed/daily_targets.csv' WITH (FORMAT csv, HEADER true)
+\copy public.actions (action_id, period, cause, confidence, evidence_or_test, action, owner, expected_recovery_inr, due_date, status) FROM 'data/seed/actions.csv' WITH (FORMAT csv, HEADER true)
+DO $$ BEGIN
+  IF (SELECT count(*) FROM public.regions) <> 4 THEN RAISE EXCEPTION 'Unexpected row count in regions'; END IF;
+  IF (SELECT count(*) FROM public.channels) <> 2 THEN RAISE EXCEPTION 'Unexpected row count in channels'; END IF;
+  IF (SELECT count(*) FROM public.products) <> 100 THEN RAISE EXCEPTION 'Unexpected row count in products'; END IF;
+  IF (SELECT count(*) FROM public.promotions) <> 6 THEN RAISE EXCEPTION 'Unexpected row count in promotions'; END IF;
+  IF (SELECT count(*) FROM public.customers) <> 2000 THEN RAISE EXCEPTION 'Unexpected row count in customers'; END IF;
+  IF (SELECT count(*) FROM public.orders) <> 15104 THEN RAISE EXCEPTION 'Unexpected row count in orders'; END IF;
+  IF (SELECT count(*) FROM public.order_lines) <> 25000 THEN RAISE EXCEPTION 'Unexpected row count in order_lines'; END IF;
+  IF (SELECT count(*) FROM public.returns) <> 950 THEN RAISE EXCEPTION 'Unexpected row count in returns'; END IF;
+  IF (SELECT count(*) FROM public.daily_targets) <> 2908 THEN RAISE EXCEPTION 'Unexpected row count in daily_targets'; END IF;
+  IF (SELECT count(*) FROM public.actions) <> 15 THEN RAISE EXCEPTION 'Unexpected row count in actions'; END IF;
+END $$;
+COMMIT;
+SELECT count(*) AS sales_lines FROM public.order_lines;
+SELECT extract(quarter from o.invoice_date) AS quarter, sum(l.net_sales) AS net_sales
+FROM public.orders o JOIN public.order_lines l ON l.order_id=o.order_id
+WHERE o.order_status='Completed' AND o.invoice_date >= DATE '2026-04-01' AND o.invoice_date < DATE '2026-10-01'
+GROUP BY 1 ORDER BY 1;

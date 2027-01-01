@@ -1,0 +1,2001 @@
+customer_id,segment,region_id,state,city
+C0001,Wholesale,R2,Odisha,Bhubaneswar
+C0002,Retail,R4,Telangana,Hyderabad
+C0003,Corporate,R1,Gujarat,Surat
+C0004,Corporate,R4,Karnataka,Bengaluru
+C0005,Retail,R3,Punjab,Ludhiana
+C0006,Corporate,R3,Punjab,Ludhiana
+C0007,Wholesale,R2,Bihar,Patna
+C0008,Retail,R3,Rajasthan,Jaipur
+C0009,Wholesale,R4,Kerala,Kochi
+C0010,Retail,R1,Maharashtra,Pune
+C0011,Retail,R1,Maharashtra,Pune
+C0012,Retail,R3,Punjab,Ludhiana
+C0013,Retail,R3,Punjab,Ludhiana
+C0014,Retail,R2,West Bengal,Kolkata
+C0015,Retail,R3,Punjab,Ludhiana
+C0016,Retail,R3,Punjab,Ludhiana
+C0017,Retail,R4,Telangana,Hyderabad
+C0018,Retail,R4,Karnataka,Bengaluru
+C0019,Corporate,R4,Telangana,Hyderabad
+C0020,Retail,R1,Gujarat,Ahmedabad
+C0021,Retail,R4,Karnataka,Bengaluru
+C0022,Retail,R3,Haryana,Gurugram
+C0023,Retail,R3,Rajasthan,Jaipur
+C0024,Retail,R3,Rajasthan,Jaipur
+C0025,Retail,R4,Karnataka,Bengaluru
+C0026,Retail,R2,Odisha,Bhubaneswar
+C0027,Wholesale,R2,Jharkhand,Ranchi
+C0028,Retail,R4,Kerala,Kochi
+C0029,Retail,R4,Kerala,Kochi
+C0030,Retail,R2,West Bengal,Kolkata
+C0031,Retail,R1,Gujarat,Surat
+C0032,Retail,R4,Telangana,Hyderabad
+C0033,Retail,R1,Gujarat,Ahmedabad
+C0034,Retail,R1,Gujarat,Surat
+C0035,Retail,R2,Odisha,Bhubaneswar
+C0036,Retail,R3,Rajasthan,Jaipur
+C0037,Retail,R2,West Bengal,Kolkata
+C0038,Retail,R3,Delhi,Delhi
+C0039,Retail,R3,Rajasthan,Jaipur
+C0040,Retail,R2,Odisha,Bhubaneswar
+C0041,Wholesale,R1,Maharashtra,Pune
+C0042,Corporate,R4,Telangana,Hyderabad
+C0043,Retail,R1,Maharashtra,Mumbai
+C0044,Retail,R4,Kerala,Kochi
+C0045,Retail,R3,Rajasthan,Jaipur
+C0046,Wholesale,R2,Odisha,Bhubaneswar
+C0047,Retail,R1,Gujarat,Surat
+C0048,Retail,R2,Bihar,Patna
+C0049,Wholesale,R3,Delhi,Delhi
+C0050,Corporate,R2,West Bengal,Kolkata
+C0051,Retail,R1,Gujarat,Surat
+C0052,Corporate,R2,Jharkhand,Ranchi
+C0053,Retail,R4,Telangana,Hyderabad
+C0054,Wholesale,R4,Kerala,Kochi
+C0055,Retail,R3,Haryana,Gurugram
+C0056,Retail,R4,Tamil Nadu,Chennai
+C0057,Retail,R2,West Bengal,Kolkata
+C0058,Retail,R3,Delhi,Delhi
+C0059,Retail,R3,Delhi,Delhi
+C0060,Retail,R4,Telangana,Hyderabad
+C0061,Corporate,R2,Odisha,Bhubaneswar
+C0062,Retail,R2,West Bengal,Kolkata
+C0063,Wholesale,R4,Karnataka,Bengaluru
+C0064,Retail,R2,Odisha,Bhubaneswar
+C0065,Retail,R1,Maharashtra,Pune
+C0066,Retail,R3,Haryana,Gurugram
+C0067,Retail,R1,Maharashtra,Mumbai
+C0068,Retail,R3,Haryana,Gurugram
+C0069,Retail,R1,Maharashtra,Pune
+C0070,Retail,R1,Maharashtra,Mumbai
+C0071,Retail,R4,Kerala,Kochi
+C0072,Retail,R1,Gujarat,Ahmedabad
+C0073,Corporate,R2,Jharkhand,Ranchi
+C0074,Retail,R3,Delhi,Delhi
+C0075,Retail,R1,Maharashtra,Pune
+C0076,Retail,R1,Gujarat,Ahmedabad
+C0077,Corporate,R3,Haryana,Gurugram
+C0078,Retail,R1,Maharashtra,Mumbai
+C0079,Retail,R4,Telangana,Hyderabad
+C0080,Retail,R1,Gujarat,Surat
+C0081,Retail,R4,Telangana,Hyderabad
+C0082,Wholesale,R1,Gujarat,Surat
+C0083,Corporate,R1,Maharashtra,Mumbai
+C0084,Retail,R1,Maharashtra,Mumbai
+C0085,Retail,R4,Karnataka,Bengaluru
+C0086,Retail,R4,Karnataka,Bengaluru
+C0087,Wholesale,R3,Haryana,Gurugram
+C0088,Retail,R1,Gujarat,Ahmedabad
+C0089,Wholesale,R1,Gujarat,Ahmedabad
+C0090,Corporate,R2,Jharkhand,Ranchi
+C0091,Retail,R2,Odisha,Bhubaneswar
+C0092,Retail,R2,Odisha,Bhubaneswar
+C0093,Wholesale,R4,Telangana,Hyderabad
+C0094,Retail,R1,Maharashtra,Mumbai
+C0095,Retail,R3,Rajasthan,Jaipur
+C0096,Retail,R2,Bihar,Patna
+C0097,Retail,R1,Maharashtra,Mumbai
+C0098,Retail,R4,Kerala,Kochi
+C0099,Retail,R1,Gujarat,Ahmedabad
+C0100,Retail,R2,West Bengal,Kolkata
+C0101,Corporate,R2,Bihar,Patna
+C0102,Retail,R3,Rajasthan,Jaipur
+C0103,Retail,R1,Gujarat,Ahmedabad
+C0104,Wholesale,R2,Jharkhand,Ranchi
+C0105,Wholesale,R3,Delhi,Delhi
+C0106,Retail,R2,Jharkhand,Ranchi
+C0107,Retail,R1,Gujarat,Ahmedabad
+C0108,Wholesale,R3,Haryana,Gurugram
+C0109,Retail,R3,Haryana,Gurugram
+C0110,Wholesale,R4,Kerala,Kochi
+C0111,Retail,R4,Karnataka,Bengaluru
+C0112,Retail,R2,West Bengal,Kolkata
+C0113,Wholesale,R3,Rajasthan,Jaipur
+C0114,Wholesale,R4,Tamil Nadu,Chennai
+C0115,Retail,R4,Karnataka,Bengaluru
+C0116,Retail,R1,Maharashtra,Pune
+C0117,Corporate,R3,Delhi,Delhi
+C0118,Retail,R2,West Bengal,Kolkata
+C0119,Retail,R1,Gujarat,Surat
+C0120,Retail,R1,Maharashtra,Pune
+C0121,Retail,R3,Delhi,Delhi
+C0122,Retail,R4,Karnataka,Bengaluru
+C0123,Retail,R2,Odisha,Bhubaneswar
+C0124,Retail,R1,Maharashtra,Mumbai
+C0125,Retail,R4,Kerala,Kochi
+C0126,Retail,R2,Jharkhand,Ranchi
+C0127,Retail,R2,West Bengal,Kolkata
+C0128,Corporate,R4,Telangana,Hyderabad
+C0129,Wholesale,R1,Maharashtra,Mumbai
+C0130,Retail,R1,Gujarat,Surat
+C0131,Retail,R2,Jharkhand,Ranchi
+C0132,Wholesale,R3,Rajasthan,Jaipur
+C0133,Retail,R4,Tamil Nadu,Chennai
+C0134,Retail,R2,Bihar,Patna
+C0135,Corporate,R1,Gujarat,Ahmedabad
+C0136,Retail,R1,Maharashtra,Pune
+C0137,Wholesale,R2,Bihar,Patna
+C0138,Retail,R4,Kerala,Kochi
+C0139,Retail,R4,Telangana,Hyderabad
+C0140,Corporate,R3,Rajasthan,Jaipur
+C0141,Retail,R2,West Bengal,Kolkata
+C0142,Retail,R4,Telangana,Hyderabad
+C0143,Retail,R3,Rajasthan,Jaipur
+C0144,Retail,R1,Gujarat,Surat
+C0145,Retail,R2,Jharkhand,Ranchi
+C0146,Wholesale,R2,Odisha,Bhubaneswar
+C0147,Retail,R1,Maharashtra,Mumbai
+C0148,Retail,R1,Maharashtra,Pune
+C0149,Retail,R3,Haryana,Gurugram
+C0150,Retail,R3,Delhi,Delhi
+C0151,Retail,R3,Rajasthan,Jaipur
+C0152,Retail,R1,Gujarat,Surat
+C0153,Retail,R4,Telangana,Hyderabad
+C0154,Retail,R2,Bihar,Patna
+C0155,Retail,R1,Gujarat,Surat
+C0156,Retail,R3,Rajasthan,Jaipur
+C0157,Retail,R2,West Bengal,Kolkata
+C0158,Corporate,R1,Gujarat,Surat
+C0159,Corporate,R3,Punjab,Ludhiana
+C0160,Retail,R1,Maharashtra,Pune
+C0161,Retail,R1,Maharashtra,Pune
+C0162,Retail,R1,Gujarat,Ahmedabad
+C0163,Retail,R2,Odisha,Bhubaneswar
+C0164,Corporate,R3,Punjab,Ludhiana
+C0165,Retail,R3,Haryana,Gurugram
+C0166,Wholesale,R4,Tamil Nadu,Chennai
+C0167,Retail,R3,Rajasthan,Jaipur
+C0168,Corporate,R4,Telangana,Hyderabad
+C0169,Retail,R1,Gujarat,Ahmedabad
+C0170,Retail,R2,Odisha,Bhubaneswar
+C0171,Wholesale,R3,Haryana,Gurugram
+C0172,Retail,R3,Rajasthan,Jaipur
+C0173,Retail,R1,Maharashtra,Pune
+C0174,Retail,R3,Delhi,Delhi
+C0175,Retail,R3,Haryana,Gurugram
+C0176,Retail,R3,Delhi,Delhi
+C0177,Retail,R2,West Bengal,Kolkata
+C0178,Corporate,R1,Gujarat,Ahmedabad
+C0179,Retail,R2,West Bengal,Kolkata
+C0180,Wholesale,R1,Maharashtra,Pune
+C0181,Retail,R3,Haryana,Gurugram
+C0182,Retail,R3,Haryana,Gurugram
+C0183,Retail,R1,Gujarat,Ahmedabad
+C0184,Retail,R2,Jharkhand,Ranchi
+C0185,Retail,R2,Bihar,Patna
+C0186,Retail,R1,Gujarat,Surat
+C0187,Corporate,R3,Haryana,Gurugram
+C0188,Corporate,R1,Gujarat,Surat
+C0189,Wholesale,R2,Odisha,Bhubaneswar
+C0190,Retail,R3,Rajasthan,Jaipur
+C0191,Corporate,R4,Kerala,Kochi
+C0192,Retail,R3,Punjab,Ludhiana
+C0193,Retail,R3,Rajasthan,Jaipur
+C0194,Retail,R1,Gujarat,Surat
+C0195,Retail,R3,Delhi,Delhi
+C0196,Corporate,R1,Gujarat,Surat
+C0197,Retail,R4,Kerala,Kochi
+C0198,Wholesale,R1,Gujarat,Surat
+C0199,Wholesale,R3,Haryana,Gurugram
+C0200,Retail,R2,Jharkhand,Ranchi
+C0201,Retail,R2,Odisha,Bhubaneswar
+C0202,Wholesale,R2,Jharkhand,Ranchi
+C0203,Retail,R3,Punjab,Ludhiana
+C0204,Retail,R3,Rajasthan,Jaipur
+C0205,Wholesale,R2,West Bengal,Kolkata
+C0206,Retail,R3,Rajasthan,Jaipur
+C0207,Retail,R2,West Bengal,Kolkata
+C0208,Wholesale,R4,Kerala,Kochi
+C0209,Retail,R4,Kerala,Kochi
+C0210,Retail,R4,Karnataka,Bengaluru
+C0211,Retail,R4,Karnataka,Bengaluru
+C0212,Corporate,R2,Bihar,Patna
+C0213,Retail,R4,Karnataka,Bengaluru
+C0214,Retail,R3,Delhi,Delhi
+C0215,Retail,R2,Bihar,Patna
+C0216,Retail,R4,Tamil Nadu,Chennai
+C0217,Retail,R1,Gujarat,Surat
+C0218,Retail,R2,Odisha,Bhubaneswar
+C0219,Retail,R1,Maharashtra,Mumbai
+C0220,Retail,R1,Gujarat,Surat
+C0221,Retail,R2,Odisha,Bhubaneswar
+C0222,Corporate,R2,Jharkhand,Ranchi
+C0223,Retail,R3,Delhi,Delhi
+C0224,Retail,R1,Maharashtra,Pune
+C0225,Retail,R4,Telangana,Hyderabad
+C0226,Retail,R4,Telangana,Hyderabad
+C0227,Corporate,R2,West Bengal,Kolkata
+C0228,Retail,R4,Kerala,Kochi
+C0229,Retail,R3,Haryana,Gurugram
+C0230,Retail,R2,Bihar,Patna
+C0231,Retail,R2,Jharkhand,Ranchi
+C0232,Retail,R1,Gujarat,Ahmedabad
+C0233,Retail,R3,Haryana,Gurugram
+C0234,Wholesale,R4,Tamil Nadu,Chennai
+C0235,Retail,R4,Tamil Nadu,Chennai
+C0236,Corporate,R1,Maharashtra,Mumbai
+C0237,Retail,R1,Maharashtra,Pune
+C0238,Retail,R4,Karnataka,Bengaluru
+C0239,Retail,R1,Maharashtra,Pune
+C0240,Corporate,R4,Telangana,Hyderabad
+C0241,Retail,R3,Punjab,Ludhiana
+C0242,Corporate,R1,Gujarat,Ahmedabad
+C0243,Wholesale,R2,Jharkhand,Ranchi
+C0244,Retail,R4,Kerala,Kochi
+C0245,Retail,R1,Maharashtra,Pune
+C0246,Corporate,R1,Gujarat,Ahmedabad
+C0247,Corporate,R4,Tamil Nadu,Chennai
+C0248,Retail,R3,Punjab,Ludhiana
+C0249,Retail,R1,Maharashtra,Mumbai
+C0250,Retail,R3,Punjab,Ludhiana
+C0251,Retail,R4,Kerala,Kochi
+C0252,Wholesale,R4,Tamil Nadu,Chennai
+C0253,Retail,R2,Bihar,Patna
+C0254,Retail,R2,West Bengal,Kolkata
+C0255,Corporate,R3,Haryana,Gurugram
+C0256,Retail,R2,Odisha,Bhubaneswar
+C0257,Retail,R2,Jharkhand,Ranchi
+C0258,Retail,R4,Telangana,Hyderabad
+C0259,Retail,R4,Tamil Nadu,Chennai
+C0260,Retail,R3,Delhi,Delhi
+C0261,Wholesale,R1,Maharashtra,Mumbai
+C0262,Retail,R3,Haryana,Gurugram
+C0263,Retail,R1,Gujarat,Surat
+C0264,Wholesale,R1,Gujarat,Surat
+C0265,Retail,R1,Maharashtra,Pune
+C0266,Wholesale,R1,Maharashtra,Mumbai
+C0267,Retail,R3,Punjab,Ludhiana
+C0268,Retail,R3,Punjab,Ludhiana
+C0269,Wholesale,R4,Kerala,Kochi
+C0270,Wholesale,R1,Maharashtra,Pune
+C0271,Retail,R1,Maharashtra,Pune
+C0272,Retail,R4,Karnataka,Bengaluru
+C0273,Corporate,R2,Jharkhand,Ranchi
+C0274,Retail,R1,Gujarat,Ahmedabad
+C0275,Retail,R4,Karnataka,Bengaluru
+C0276,Retail,R2,Odisha,Bhubaneswar
+C0277,Wholesale,R4,Telangana,Hyderabad
+C0278,Corporate,R2,Jharkhand,Ranchi
+C0279,Retail,R2,Bihar,Patna
+C0280,Corporate,R3,Delhi,Delhi
+C0281,Retail,R4,Karnataka,Bengaluru
+C0282,Retail,R3,Rajasthan,Jaipur
+C0283,Retail,R3,Delhi,Delhi
+C0284,Retail,R1,Maharashtra,Pune
+C0285,Retail,R2,Odisha,Bhubaneswar
+C0286,Retail,R4,Telangana,Hyderabad
+C0287,Wholesale,R4,Kerala,Kochi
+C0288,Retail,R3,Haryana,Gurugram
+C0289,Retail,R2,Bihar,Patna
+C0290,Retail,R4,Karnataka,Bengaluru
+C0291,Retail,R2,Bihar,Patna
+C0292,Retail,R1,Gujarat,Ahmedabad
+C0293,Retail,R1,Gujarat,Surat
+C0294,Retail,R1,Maharashtra,Mumbai
+C0295,Wholesale,R1,Gujarat,Surat
+C0296,Retail,R1,Maharashtra,Mumbai
+C0297,Corporate,R3,Punjab,Ludhiana
+C0298,Retail,R4,Kerala,Kochi
+C0299,Retail,R3,Delhi,Delhi
+C0300,Retail,R1,Maharashtra,Mumbai
+C0301,Retail,R4,Tamil Nadu,Chennai
+C0302,Wholesale,R1,Maharashtra,Pune
+C0303,Retail,R4,Telangana,Hyderabad
+C0304,Wholesale,R3,Delhi,Delhi
+C0305,Corporate,R1,Maharashtra,Mumbai
+C0306,Retail,R2,Odisha,Bhubaneswar
+C0307,Retail,R1,Gujarat,Surat
+C0308,Corporate,R2,Jharkhand,Ranchi
+C0309,Retail,R2,Odisha,Bhubaneswar
+C0310,Retail,R4,Kerala,Kochi
+C0311,Wholesale,R3,Rajasthan,Jaipur
+C0312,Retail,R1,Gujarat,Ahmedabad
+C0313,Wholesale,R3,Delhi,Delhi
+C0314,Retail,R3,Haryana,Gurugram
+C0315,Retail,R1,Gujarat,Surat
+C0316,Corporate,R2,Bihar,Patna
+C0317,Retail,R1,Maharashtra,Pune
+C0318,Corporate,R1,Gujarat,Ahmedabad
+C0319,Retail,R1,Maharashtra,Mumbai
+C0320,Retail,R1,Maharashtra,Pune
+C0321,Retail,R2,Odisha,Bhubaneswar
+C0322,Retail,R1,Gujarat,Ahmedabad
+C0323,Wholesale,R4,Karnataka,Bengaluru
+C0324,Wholesale,R2,Odisha,Bhubaneswar
+C0325,Retail,R2,Odisha,Bhubaneswar
+C0326,Corporate,R1,Maharashtra,Mumbai
+C0327,Wholesale,R3,Rajasthan,Jaipur
+C0328,Retail,R2,Bihar,Patna
+C0329,Retail,R3,Punjab,Ludhiana
+C0330,Wholesale,R3,Haryana,Gurugram
+C0331,Retail,R1,Gujarat,Ahmedabad
+C0332,Retail,R2,West Bengal,Kolkata
+C0333,Retail,R1,Maharashtra,Pune
+C0334,Wholesale,R1,Maharashtra,Pune
+C0335,Retail,R3,Punjab,Ludhiana
+C0336,Retail,R2,Jharkhand,Ranchi
+C0337,Retail,R3,Delhi,Delhi
+C0338,Wholesale,R1,Maharashtra,Pune
+C0339,Corporate,R3,Punjab,Ludhiana
+C0340,Wholesale,R4,Telangana,Hyderabad
+C0341,Retail,R3,Delhi,Delhi
+C0342,Retail,R4,Kerala,Kochi
+C0343,Retail,R3,Haryana,Gurugram
+C0344,Retail,R3,Rajasthan,Jaipur
+C0345,Retail,R3,Punjab,Ludhiana
+C0346,Retail,R2,West Bengal,Kolkata
+C0347,Retail,R2,West Bengal,Kolkata
+C0348,Retail,R2,Odisha,Bhubaneswar
+C0349,Retail,R2,Odisha,Bhubaneswar
+C0350,Retail,R4,Kerala,Kochi
+C0351,Retail,R1,Maharashtra,Pune
+C0352,Retail,R2,Odisha,Bhubaneswar
+C0353,Retail,R2,Jharkhand,Ranchi
+C0354,Retail,R1,Maharashtra,Mumbai
+C0355,Retail,R2,Bihar,Patna
+C0356,Corporate,R4,Telangana,Hyderabad
+C0357,Retail,R3,Delhi,Delhi
+C0358,Wholesale,R3,Punjab,Ludhiana
+C0359,Retail,R1,Gujarat,Surat
+C0360,Retail,R3,Rajasthan,Jaipur
+C0361,Wholesale,R4,Tamil Nadu,Chennai
+C0362,Retail,R2,West Bengal,Kolkata
+C0363,Wholesale,R3,Punjab,Ludhiana
+C0364,Retail,R2,West Bengal,Kolkata
+C0365,Retail,R1,Gujarat,Ahmedabad
+C0366,Corporate,R1,Maharashtra,Pune
+C0367,Retail,R3,Punjab,Ludhiana
+C0368,Retail,R4,Karnataka,Bengaluru
+C0369,Corporate,R3,Haryana,Gurugram
+C0370,Retail,R4,Karnataka,Bengaluru
+C0371,Wholesale,R3,Punjab,Ludhiana
+C0372,Retail,R2,Odisha,Bhubaneswar
+C0373,Retail,R3,Punjab,Ludhiana
+C0374,Retail,R4,Telangana,Hyderabad
+C0375,Corporate,R4,Telangana,Hyderabad
+C0376,Corporate,R3,Rajasthan,Jaipur
+C0377,Retail,R4,Karnataka,Bengaluru
+C0378,Corporate,R1,Gujarat,Surat
+C0379,Wholesale,R3,Haryana,Gurugram
+C0380,Retail,R1,Maharashtra,Pune
+C0381,Retail,R3,Haryana,Gurugram
+C0382,Retail,R2,West Bengal,Kolkata
+C0383,Retail,R1,Gujarat,Ahmedabad
+C0384,Corporate,R4,Karnataka,Bengaluru
+C0385,Retail,R1,Gujarat,Ahmedabad
+C0386,Retail,R2,Odisha,Bhubaneswar
+C0387,Wholesale,R1,Gujarat,Surat
+C0388,Retail,R3,Delhi,Delhi
+C0389,Wholesale,R1,Maharashtra,Mumbai
+C0390,Wholesale,R2,West Bengal,Kolkata
+C0391,Retail,R1,Gujarat,Ahmedabad
+C0392,Retail,R2,Jharkhand,Ranchi
+C0393,Corporate,R3,Punjab,Ludhiana
+C0394,Retail,R3,Haryana,Gurugram
+C0395,Wholesale,R1,Gujarat,Surat
+C0396,Retail,R4,Kerala,Kochi
+C0397,Retail,R2,West Bengal,Kolkata
+C0398,Retail,R4,Kerala,Kochi
+C0399,Retail,R4,Tamil Nadu,Chennai
+C0400,Retail,R1,Gujarat,Surat
+C0401,Corporate,R3,Rajasthan,Jaipur
+C0402,Retail,R1,Gujarat,Ahmedabad
+C0403,Wholesale,R2,Bihar,Patna
+C0404,Wholesale,R1,Maharashtra,Mumbai
+C0405,Retail,R3,Delhi,Delhi
+C0406,Retail,R3,Delhi,Delhi
+C0407,Corporate,R2,Odisha,Bhubaneswar
+C0408,Corporate,R4,Tamil Nadu,Chennai
+C0409,Retail,R2,Jharkhand,Ranchi
+C0410,Retail,R3,Haryana,Gurugram
+C0411,Retail,R3,Haryana,Gurugram
+C0412,Retail,R4,Kerala,Kochi
+C0413,Retail,R4,Telangana,Hyderabad
+C0414,Retail,R1,Gujarat,Surat
+C0415,Retail,R4,Kerala,Kochi
+C0416,Wholesale,R4,Kerala,Kochi
+C0417,Retail,R1,Maharashtra,Mumbai
+C0418,Retail,R1,Maharashtra,Pune
+C0419,Retail,R1,Maharashtra,Mumbai
+C0420,Retail,R3,Delhi,Delhi
+C0421,Retail,R3,Delhi,Delhi
+C0422,Retail,R2,Jharkhand,Ranchi
+C0423,Corporate,R1,Gujarat,Surat
+C0424,Retail,R1,Gujarat,Surat
+C0425,Corporate,R2,West Bengal,Kolkata
+C0426,Retail,R3,Delhi,Delhi
+C0427,Retail,R4,Kerala,Kochi
+C0428,Wholesale,R1,Gujarat,Surat
+C0429,Retail,R4,Telangana,Hyderabad
+C0430,Wholesale,R4,Tamil Nadu,Chennai
+C0431,Retail,R4,Kerala,Kochi
+C0432,Retail,R1,Maharashtra,Mumbai
+C0433,Retail,R3,Delhi,Delhi
+C0434,Corporate,R2,Bihar,Patna
+C0435,Retail,R4,Telangana,Hyderabad
+C0436,Wholesale,R2,Odisha,Bhubaneswar
+C0437,Retail,R2,Odisha,Bhubaneswar
+C0438,Retail,R2,Odisha,Bhubaneswar
+C0439,Wholesale,R1,Gujarat,Ahmedabad
+C0440,Retail,R3,Delhi,Delhi
+C0441,Retail,R1,Gujarat,Ahmedabad
+C0442,Corporate,R3,Haryana,Gurugram
+C0443,Retail,R3,Delhi,Delhi
+C0444,Retail,R2,Jharkhand,Ranchi
+C0445,Retail,R4,Karnataka,Bengaluru
+C0446,Retail,R2,Odisha,Bhubaneswar
+C0447,Retail,R2,Bihar,Patna
+C0448,Retail,R2,Jharkhand,Ranchi
+C0449,Retail,R3,Haryana,Gurugram
+C0450,Corporate,R1,Maharashtra,Mumbai
+C0451,Retail,R3,Punjab,Ludhiana
+C0452,Retail,R1,Maharashtra,Pune
+C0453,Wholesale,R2,Jharkhand,Ranchi
+C0454,Retail,R4,Telangana,Hyderabad
+C0455,Retail,R2,Jharkhand,Ranchi
+C0456,Retail,R1,Maharashtra,Mumbai
+C0457,Retail,R1,Gujarat,Surat
+C0458,Retail,R2,West Bengal,Kolkata
+C0459,Retail,R3,Rajasthan,Jaipur
+C0460,Wholesale,R4,Telangana,Hyderabad
+C0461,Retail,R1,Gujarat,Surat
+C0462,Wholesale,R3,Delhi,Delhi
+C0463,Retail,R4,Kerala,Kochi
+C0464,Retail,R2,West Bengal,Kolkata
+C0465,Retail,R1,Gujarat,Surat
+C0466,Retail,R2,Jharkhand,Ranchi
+C0467,Retail,R3,Haryana,Gurugram
+C0468,Retail,R1,Maharashtra,Pune
+C0469,Retail,R1,Maharashtra,Pune
+C0470,Retail,R2,Bihar,Patna
+C0471,Corporate,R3,Rajasthan,Jaipur
+C0472,Retail,R1,Gujarat,Surat
+C0473,Retail,R2,Jharkhand,Ranchi
+C0474,Retail,R2,Odisha,Bhubaneswar
+C0475,Retail,R4,Kerala,Kochi
+C0476,Retail,R1,Maharashtra,Mumbai
+C0477,Corporate,R3,Haryana,Gurugram
+C0478,Retail,R1,Maharashtra,Pune
+C0479,Retail,R3,Delhi,Delhi
+C0480,Retail,R3,Rajasthan,Jaipur
+C0481,Retail,R2,Bihar,Patna
+C0482,Retail,R3,Punjab,Ludhiana
+C0483,Retail,R1,Gujarat,Ahmedabad
+C0484,Corporate,R4,Karnataka,Bengaluru
+C0485,Wholesale,R4,Telangana,Hyderabad
+C0486,Wholesale,R2,West Bengal,Kolkata
+C0487,Retail,R1,Gujarat,Surat
+C0488,Corporate,R1,Maharashtra,Pune
+C0489,Retail,R1,Gujarat,Surat
+C0490,Retail,R4,Karnataka,Bengaluru
+C0491,Corporate,R1,Maharashtra,Pune
+C0492,Retail,R2,Odisha,Bhubaneswar
+C0493,Retail,R4,Kerala,Kochi
+C0494,Wholesale,R3,Delhi,Delhi
+C0495,Retail,R3,Haryana,Gurugram
+C0496,Retail,R1,Gujarat,Ahmedabad
+C0497,Retail,R2,Jharkhand,Ranchi
+C0498,Corporate,R4,Telangana,Hyderabad
+C0499,Wholesale,R2,Bihar,Patna
+C0500,Retail,R1,Maharashtra,Mumbai
+C0501,Retail,R1,Gujarat,Surat
+C0502,Retail,R2,West Bengal,Kolkata
+C0503,Corporate,R2,Jharkhand,Ranchi
+C0504,Retail,R2,West Bengal,Kolkata
+C0505,Retail,R2,Jharkhand,Ranchi
+C0506,Retail,R1,Gujarat,Ahmedabad
+C0507,Corporate,R2,Odisha,Bhubaneswar
+C0508,Retail,R3,Punjab,Ludhiana
+C0509,Retail,R4,Karnataka,Bengaluru
+C0510,Retail,R4,Karnataka,Bengaluru
+C0511,Retail,R4,Telangana,Hyderabad
+C0512,Corporate,R2,Jharkhand,Ranchi
+C0513,Wholesale,R4,Telangana,Hyderabad
+C0514,Retail,R2,Bihar,Patna
+C0515,Retail,R4,Karnataka,Bengaluru
+C0516,Corporate,R1,Gujarat,Ahmedabad
+C0517,Retail,R3,Haryana,Gurugram
+C0518,Wholesale,R4,Tamil Nadu,Chennai
+C0519,Retail,R2,Bihar,Patna
+C0520,Retail,R2,Jharkhand,Ranchi
+C0521,Retail,R3,Haryana,Gurugram
+C0522,Retail,R3,Haryana,Gurugram
+C0523,Retail,R1,Maharashtra,Pune
+C0524,Wholesale,R3,Haryana,Gurugram
+C0525,Retail,R4,Kerala,Kochi
+C0526,Retail,R4,Telangana,Hyderabad
+C0527,Retail,R2,Bihar,Patna
+C0528,Corporate,R2,West Bengal,Kolkata
+C0529,Wholesale,R1,Maharashtra,Pune
+C0530,Retail,R2,Bihar,Patna
+C0531,Retail,R3,Punjab,Ludhiana
+C0532,Retail,R1,Gujarat,Ahmedabad
+C0533,Retail,R4,Karnataka,Bengaluru
+C0534,Retail,R4,Tamil Nadu,Chennai
+C0535,Corporate,R2,West Bengal,Kolkata
+C0536,Retail,R1,Gujarat,Surat
+C0537,Retail,R3,Delhi,Delhi
+C0538,Retail,R2,Jharkhand,Ranchi
+C0539,Retail,R2,Jharkhand,Ranchi
+C0540,Retail,R2,West Bengal,Kolkata
+C0541,Retail,R1,Maharashtra,Pune
+C0542,Wholesale,R3,Punjab,Ludhiana
+C0543,Corporate,R4,Telangana,Hyderabad
+C0544,Retail,R2,West Bengal,Kolkata
+C0545,Retail,R4,Tamil Nadu,Chennai
+C0546,Retail,R2,Jharkhand,Ranchi
+C0547,Retail,R2,Odisha,Bhubaneswar
+C0548,Corporate,R2,Odisha,Bhubaneswar
+C0549,Wholesale,R2,West Bengal,Kolkata
+C0550,Corporate,R4,Karnataka,Bengaluru
+C0551,Wholesale,R3,Delhi,Delhi
+C0552,Retail,R2,Odisha,Bhubaneswar
+C0553,Retail,R4,Karnataka,Bengaluru
+C0554,Retail,R1,Gujarat,Surat
+C0555,Wholesale,R4,Kerala,Kochi
+C0556,Wholesale,R3,Delhi,Delhi
+C0557,Retail,R3,Haryana,Gurugram
+C0558,Retail,R3,Haryana,Gurugram
+C0559,Retail,R3,Delhi,Delhi
+C0560,Retail,R3,Rajasthan,Jaipur
+C0561,Wholesale,R2,Odisha,Bhubaneswar
+C0562,Retail,R3,Punjab,Ludhiana
+C0563,Corporate,R3,Rajasthan,Jaipur
+C0564,Retail,R4,Tamil Nadu,Chennai
+C0565,Retail,R3,Punjab,Ludhiana
+C0566,Corporate,R3,Punjab,Ludhiana
+C0567,Retail,R1,Gujarat,Ahmedabad
+C0568,Wholesale,R1,Maharashtra,Mumbai
+C0569,Retail,R2,West Bengal,Kolkata
+C0570,Retail,R1,Maharashtra,Pune
+C0571,Retail,R4,Telangana,Hyderabad
+C0572,Retail,R4,Telangana,Hyderabad
+C0573,Retail,R3,Haryana,Gurugram
+C0574,Retail,R3,Delhi,Delhi
+C0575,Retail,R4,Telangana,Hyderabad
+C0576,Corporate,R4,Telangana,Hyderabad
+C0577,Retail,R1,Maharashtra,Mumbai
+C0578,Retail,R3,Delhi,Delhi
+C0579,Retail,R3,Punjab,Ludhiana
+C0580,Corporate,R4,Kerala,Kochi
+C0581,Retail,R1,Maharashtra,Mumbai
+C0582,Retail,R4,Karnataka,Bengaluru
+C0583,Retail,R1,Gujarat,Surat
+C0584,Retail,R1,Maharashtra,Mumbai
+C0585,Retail,R4,Karnataka,Bengaluru
+C0586,Retail,R2,West Bengal,Kolkata
+C0587,Corporate,R4,Kerala,Kochi
+C0588,Retail,R1,Maharashtra,Mumbai
+C0589,Corporate,R3,Delhi,Delhi
+C0590,Retail,R2,Odisha,Bhubaneswar
+C0591,Retail,R1,Maharashtra,Pune
+C0592,Retail,R1,Gujarat,Ahmedabad
+C0593,Retail,R1,Gujarat,Surat
+C0594,Retail,R1,Gujarat,Surat
+C0595,Wholesale,R2,West Bengal,Kolkata
+C0596,Retail,R3,Haryana,Gurugram
+C0597,Retail,R2,West Bengal,Kolkata
+C0598,Retail,R3,Haryana,Gurugram
+C0599,Retail,R4,Kerala,Kochi
+C0600,Retail,R1,Gujarat,Ahmedabad
+C0601,Retail,R1,Maharashtra,Pune
+C0602,Retail,R4,Karnataka,Bengaluru
+C0603,Retail,R3,Delhi,Delhi
+C0604,Retail,R3,Delhi,Delhi
+C0605,Retail,R1,Maharashtra,Mumbai
+C0606,Retail,R4,Tamil Nadu,Chennai
+C0607,Retail,R1,Gujarat,Surat
+C0608,Wholesale,R4,Telangana,Hyderabad
+C0609,Wholesale,R2,Bihar,Patna
+C0610,Retail,R2,Odisha,Bhubaneswar
+C0611,Retail,R3,Punjab,Ludhiana
+C0612,Retail,R3,Delhi,Delhi
+C0613,Corporate,R3,Haryana,Gurugram
+C0614,Corporate,R2,Jharkhand,Ranchi
+C0615,Retail,R3,Delhi,Delhi
+C0616,Retail,R4,Tamil Nadu,Chennai
+C0617,Retail,R3,Delhi,Delhi
+C0618,Corporate,R3,Punjab,Ludhiana
+C0619,Retail,R1,Maharashtra,Pune
+C0620,Retail,R1,Maharashtra,Mumbai
+C0621,Retail,R2,West Bengal,Kolkata
+C0622,Retail,R1,Gujarat,Ahmedabad
+C0623,Wholesale,R3,Haryana,Gurugram
+C0624,Retail,R4,Karnataka,Bengaluru
+C0625,Retail,R4,Kerala,Kochi
+C0626,Corporate,R3,Rajasthan,Jaipur
+C0627,Wholesale,R4,Karnataka,Bengaluru
+C0628,Wholesale,R1,Maharashtra,Pune
+C0629,Retail,R2,Bihar,Patna
+C0630,Retail,R4,Tamil Nadu,Chennai
+C0631,Retail,R2,Odisha,Bhubaneswar
+C0632,Retail,R2,Odisha,Bhubaneswar
+C0633,Corporate,R3,Punjab,Ludhiana
+C0634,Retail,R1,Maharashtra,Mumbai
+C0635,Retail,R4,Telangana,Hyderabad
+C0636,Wholesale,R2,West Bengal,Kolkata
+C0637,Retail,R1,Maharashtra,Mumbai
+C0638,Retail,R2,Odisha,Bhubaneswar
+C0639,Retail,R2,West Bengal,Kolkata
+C0640,Wholesale,R1,Gujarat,Surat
+C0641,Retail,R2,Jharkhand,Ranchi
+C0642,Retail,R2,West Bengal,Kolkata
+C0643,Retail,R2,Bihar,Patna
+C0644,Retail,R4,Tamil Nadu,Chennai
+C0645,Retail,R4,Karnataka,Bengaluru
+C0646,Wholesale,R1,Maharashtra,Pune
+C0647,Retail,R4,Telangana,Hyderabad
+C0648,Wholesale,R3,Rajasthan,Jaipur
+C0649,Retail,R4,Kerala,Kochi
+C0650,Retail,R3,Rajasthan,Jaipur
+C0651,Retail,R2,Odisha,Bhubaneswar
+C0652,Wholesale,R3,Rajasthan,Jaipur
+C0653,Retail,R4,Telangana,Hyderabad
+C0654,Retail,R1,Gujarat,Surat
+C0655,Corporate,R2,Bihar,Patna
+C0656,Retail,R2,Bihar,Patna
+C0657,Retail,R4,Tamil Nadu,Chennai
+C0658,Retail,R4,Karnataka,Bengaluru
+C0659,Retail,R4,Telangana,Hyderabad
+C0660,Retail,R1,Maharashtra,Pune
+C0661,Retail,R1,Maharashtra,Mumbai
+C0662,Retail,R2,Jharkhand,Ranchi
+C0663,Corporate,R3,Punjab,Ludhiana
+C0664,Retail,R2,West Bengal,Kolkata
+C0665,Retail,R1,Maharashtra,Pune
+C0666,Retail,R4,Tamil Nadu,Chennai
+C0667,Retail,R2,West Bengal,Kolkata
+C0668,Retail,R3,Punjab,Ludhiana
+C0669,Wholesale,R4,Tamil Nadu,Chennai
+C0670,Retail,R3,Delhi,Delhi
+C0671,Retail,R4,Telangana,Hyderabad
+C0672,Retail,R4,Tamil Nadu,Chennai
+C0673,Retail,R2,West Bengal,Kolkata
+C0674,Retail,R3,Haryana,Gurugram
+C0675,Retail,R3,Haryana,Gurugram
+C0676,Wholesale,R2,Bihar,Patna
+C0677,Corporate,R2,Jharkhand,Ranchi
+C0678,Retail,R4,Tamil Nadu,Chennai
+C0679,Retail,R4,Tamil Nadu,Chennai
+C0680,Retail,R3,Rajasthan,Jaipur
+C0681,Retail,R1,Gujarat,Ahmedabad
+C0682,Retail,R4,Tamil Nadu,Chennai
+C0683,Retail,R1,Maharashtra,Mumbai
+C0684,Wholesale,R2,Jharkhand,Ranchi
+C0685,Retail,R2,Bihar,Patna
+C0686,Corporate,R4,Telangana,Hyderabad
+C0687,Retail,R4,Kerala,Kochi
+C0688,Retail,R2,West Bengal,Kolkata
+C0689,Wholesale,R3,Rajasthan,Jaipur
+C0690,Retail,R2,Odisha,Bhubaneswar
+C0691,Retail,R4,Kerala,Kochi
+C0692,Retail,R3,Delhi,Delhi
+C0693,Retail,R4,Tamil Nadu,Chennai
+C0694,Wholesale,R1,Gujarat,Ahmedabad
+C0695,Retail,R4,Kerala,Kochi
+C0696,Retail,R4,Telangana,Hyderabad
+C0697,Retail,R2,Bihar,Patna
+C0698,Retail,R4,Telangana,Hyderabad
+C0699,Retail,R3,Punjab,Ludhiana
+C0700,Wholesale,R4,Karnataka,Bengaluru
+C0701,Retail,R2,West Bengal,Kolkata
+C0702,Retail,R4,Telangana,Hyderabad
+C0703,Retail,R1,Gujarat,Ahmedabad
+C0704,Retail,R1,Gujarat,Ahmedabad
+C0705,Retail,R3,Haryana,Gurugram
+C0706,Retail,R2,Odisha,Bhubaneswar
+C0707,Retail,R1,Maharashtra,Mumbai
+C0708,Corporate,R4,Karnataka,Bengaluru
+C0709,Wholesale,R4,Karnataka,Bengaluru
+C0710,Retail,R1,Maharashtra,Pune
+C0711,Retail,R3,Delhi,Delhi
+C0712,Wholesale,R3,Rajasthan,Jaipur
+C0713,Wholesale,R2,Odisha,Bhubaneswar
+C0714,Wholesale,R4,Telangana,Hyderabad
+C0715,Corporate,R1,Gujarat,Ahmedabad
+C0716,Retail,R4,Telangana,Hyderabad
+C0717,Retail,R1,Gujarat,Ahmedabad
+C0718,Retail,R2,West Bengal,Kolkata
+C0719,Corporate,R1,Gujarat,Surat
+C0720,Retail,R1,Gujarat,Surat
+C0721,Retail,R4,Tamil Nadu,Chennai
+C0722,Wholesale,R4,Kerala,Kochi
+C0723,Retail,R2,West Bengal,Kolkata
+C0724,Retail,R2,West Bengal,Kolkata
+C0725,Retail,R3,Haryana,Gurugram
+C0726,Retail,R4,Telangana,Hyderabad
+C0727,Retail,R2,Odisha,Bhubaneswar
+C0728,Retail,R4,Telangana,Hyderabad
+C0729,Retail,R3,Rajasthan,Jaipur
+C0730,Retail,R2,Odisha,Bhubaneswar
+C0731,Retail,R2,Odisha,Bhubaneswar
+C0732,Retail,R1,Gujarat,Ahmedabad
+C0733,Retail,R4,Kerala,Kochi
+C0734,Retail,R2,West Bengal,Kolkata
+C0735,Wholesale,R1,Gujarat,Ahmedabad
+C0736,Retail,R3,Rajasthan,Jaipur
+C0737,Retail,R1,Maharashtra,Pune
+C0738,Retail,R4,Telangana,Hyderabad
+C0739,Retail,R4,Tamil Nadu,Chennai
+C0740,Retail,R3,Haryana,Gurugram
+C0741,Retail,R2,Bihar,Patna
+C0742,Retail,R1,Gujarat,Surat
+C0743,Retail,R3,Punjab,Ludhiana
+C0744,Retail,R4,Karnataka,Bengaluru
+C0745,Wholesale,R3,Delhi,Delhi
+C0746,Retail,R4,Tamil Nadu,Chennai
+C0747,Retail,R1,Gujarat,Surat
+C0748,Corporate,R1,Maharashtra,Pune
+C0749,Retail,R4,Telangana,Hyderabad
+C0750,Retail,R1,Gujarat,Surat
+C0751,Wholesale,R4,Kerala,Kochi
+C0752,Retail,R1,Gujarat,Ahmedabad
+C0753,Retail,R4,Kerala,Kochi
+C0754,Retail,R1,Maharashtra,Mumbai
+C0755,Retail,R1,Gujarat,Surat
+C0756,Retail,R1,Gujarat,Ahmedabad
+C0757,Retail,R4,Tamil Nadu,Chennai
+C0758,Wholesale,R3,Rajasthan,Jaipur
+C0759,Retail,R2,West Bengal,Kolkata
+C0760,Retail,R1,Maharashtra,Pune
+C0761,Corporate,R2,Jharkhand,Ranchi
+C0762,Corporate,R1,Maharashtra,Pune
+C0763,Wholesale,R4,Tamil Nadu,Chennai
+C0764,Corporate,R1,Maharashtra,Pune
+C0765,Retail,R4,Tamil Nadu,Chennai
+C0766,Retail,R3,Punjab,Ludhiana
+C0767,Corporate,R2,West Bengal,Kolkata
+C0768,Retail,R3,Delhi,Delhi
+C0769,Retail,R2,Jharkhand,Ranchi
+C0770,Retail,R1,Maharashtra,Pune
+C0771,Wholesale,R2,West Bengal,Kolkata
+C0772,Wholesale,R3,Delhi,Delhi
+C0773,Retail,R2,Odisha,Bhubaneswar
+C0774,Wholesale,R1,Gujarat,Ahmedabad
+C0775,Retail,R3,Punjab,Ludhiana
+C0776,Retail,R4,Tamil Nadu,Chennai
+C0777,Retail,R2,Odisha,Bhubaneswar
+C0778,Retail,R2,West Bengal,Kolkata
+C0779,Retail,R4,Tamil Nadu,Chennai
+C0780,Retail,R1,Maharashtra,Mumbai
+C0781,Retail,R2,Bihar,Patna
+C0782,Retail,R1,Maharashtra,Mumbai
+C0783,Retail,R2,West Bengal,Kolkata
+C0784,Wholesale,R1,Maharashtra,Pune
+C0785,Retail,R3,Haryana,Gurugram
+C0786,Wholesale,R2,West Bengal,Kolkata
+C0787,Retail,R3,Delhi,Delhi
+C0788,Corporate,R3,Rajasthan,Jaipur
+C0789,Retail,R3,Haryana,Gurugram
+C0790,Retail,R4,Kerala,Kochi
+C0791,Corporate,R3,Punjab,Ludhiana
+C0792,Retail,R2,West Bengal,Kolkata
+C0793,Wholesale,R1,Gujarat,Surat
+C0794,Retail,R1,Maharashtra,Mumbai
+C0795,Retail,R4,Kerala,Kochi
+C0796,Retail,R1,Maharashtra,Mumbai
+C0797,Retail,R4,Tamil Nadu,Chennai
+C0798,Retail,R4,Kerala,Kochi
+C0799,Retail,R1,Maharashtra,Mumbai
+C0800,Corporate,R4,Kerala,Kochi
+C0801,Retail,R1,Gujarat,Ahmedabad
+C0802,Corporate,R1,Maharashtra,Mumbai
+C0803,Corporate,R2,Odisha,Bhubaneswar
+C0804,Retail,R3,Punjab,Ludhiana
+C0805,Retail,R4,Kerala,Kochi
+C0806,Corporate,R4,Karnataka,Bengaluru
+C0807,Retail,R3,Haryana,Gurugram
+C0808,Retail,R3,Rajasthan,Jaipur
+C0809,Retail,R4,Telangana,Hyderabad
+C0810,Wholesale,R2,Bihar,Patna
+C0811,Retail,R4,Karnataka,Bengaluru
+C0812,Retail,R3,Punjab,Ludhiana
+C0813,Retail,R4,Kerala,Kochi
+C0814,Retail,R2,Odisha,Bhubaneswar
+C0815,Wholesale,R1,Maharashtra,Mumbai
+C0816,Wholesale,R2,Bihar,Patna
+C0817,Wholesale,R4,Kerala,Kochi
+C0818,Wholesale,R2,West Bengal,Kolkata
+C0819,Wholesale,R1,Gujarat,Ahmedabad
+C0820,Retail,R4,Karnataka,Bengaluru
+C0821,Retail,R1,Gujarat,Ahmedabad
+C0822,Retail,R2,Odisha,Bhubaneswar
+C0823,Retail,R3,Haryana,Gurugram
+C0824,Retail,R4,Kerala,Kochi
+C0825,Retail,R1,Maharashtra,Pune
+C0826,Corporate,R2,West Bengal,Kolkata
+C0827,Wholesale,R4,Tamil Nadu,Chennai
+C0828,Corporate,R2,Odisha,Bhubaneswar
+C0829,Retail,R1,Gujarat,Surat
+C0830,Retail,R2,West Bengal,Kolkata
+C0831,Wholesale,R3,Rajasthan,Jaipur
+C0832,Retail,R1,Maharashtra,Pune
+C0833,Retail,R4,Karnataka,Bengaluru
+C0834,Retail,R2,Bihar,Patna
+C0835,Retail,R1,Gujarat,Ahmedabad
+C0836,Retail,R1,Gujarat,Ahmedabad
+C0837,Retail,R2,Odisha,Bhubaneswar
+C0838,Retail,R1,Gujarat,Ahmedabad
+C0839,Retail,R3,Delhi,Delhi
+C0840,Retail,R4,Tamil Nadu,Chennai
+C0841,Retail,R2,Odisha,Bhubaneswar
+C0842,Retail,R2,Jharkhand,Ranchi
+C0843,Retail,R2,Bihar,Patna
+C0844,Wholesale,R1,Gujarat,Surat
+C0845,Wholesale,R4,Telangana,Hyderabad
+C0846,Corporate,R2,Jharkhand,Ranchi
+C0847,Retail,R3,Punjab,Ludhiana
+C0848,Wholesale,R4,Kerala,Kochi
+C0849,Corporate,R1,Gujarat,Ahmedabad
+C0850,Retail,R1,Maharashtra,Pune
+C0851,Retail,R4,Telangana,Hyderabad
+C0852,Retail,R3,Rajasthan,Jaipur
+C0853,Corporate,R3,Punjab,Ludhiana
+C0854,Retail,R4,Tamil Nadu,Chennai
+C0855,Wholesale,R4,Karnataka,Bengaluru
+C0856,Retail,R4,Kerala,Kochi
+C0857,Corporate,R1,Gujarat,Surat
+C0858,Retail,R1,Gujarat,Surat
+C0859,Wholesale,R4,Telangana,Hyderabad
+C0860,Retail,R3,Delhi,Delhi
+C0861,Retail,R4,Kerala,Kochi
+C0862,Wholesale,R4,Kerala,Kochi
+C0863,Retail,R2,Odisha,Bhubaneswar
+C0864,Retail,R2,Bihar,Patna
+C0865,Retail,R1,Gujarat,Ahmedabad
+C0866,Wholesale,R1,Gujarat,Ahmedabad
+C0867,Retail,R1,Maharashtra,Pune
+C0868,Retail,R4,Telangana,Hyderabad
+C0869,Retail,R4,Karnataka,Bengaluru
+C0870,Corporate,R2,Bihar,Patna
+C0871,Retail,R3,Rajasthan,Jaipur
+C0872,Retail,R3,Haryana,Gurugram
+C0873,Retail,R1,Gujarat,Surat
+C0874,Retail,R2,Jharkhand,Ranchi
+C0875,Corporate,R2,Odisha,Bhubaneswar
+C0876,Retail,R3,Punjab,Ludhiana
+C0877,Retail,R1,Gujarat,Surat
+C0878,Corporate,R2,Jharkhand,Ranchi
+C0879,Retail,R2,Jharkhand,Ranchi
+C0880,Corporate,R1,Maharashtra,Pune
+C0881,Retail,R1,Maharashtra,Mumbai
+C0882,Corporate,R4,Telangana,Hyderabad
+C0883,Retail,R1,Maharashtra,Mumbai
+C0884,Corporate,R1,Gujarat,Ahmedabad
+C0885,Retail,R1,Gujarat,Ahmedabad
+C0886,Retail,R4,Karnataka,Bengaluru
+C0887,Retail,R2,Odisha,Bhubaneswar
+C0888,Retail,R3,Rajasthan,Jaipur
+C0889,Retail,R4,Tamil Nadu,Chennai
+C0890,Retail,R2,West Bengal,Kolkata
+C0891,Retail,R1,Maharashtra,Mumbai
+C0892,Retail,R3,Haryana,Gurugram
+C0893,Retail,R3,Delhi,Delhi
+C0894,Retail,R2,Bihar,Patna
+C0895,Retail,R4,Tamil Nadu,Chennai
+C0896,Retail,R1,Gujarat,Surat
+C0897,Retail,R4,Kerala,Kochi
+C0898,Retail,R4,Karnataka,Bengaluru
+C0899,Wholesale,R2,West Bengal,Kolkata
+C0900,Retail,R3,Haryana,Gurugram
+C0901,Retail,R4,Kerala,Kochi
+C0902,Wholesale,R1,Gujarat,Ahmedabad
+C0903,Retail,R4,Tamil Nadu,Chennai
+C0904,Retail,R2,Jharkhand,Ranchi
+C0905,Retail,R1,Gujarat,Ahmedabad
+C0906,Wholesale,R4,Karnataka,Bengaluru
+C0907,Retail,R4,Telangana,Hyderabad
+C0908,Retail,R3,Punjab,Ludhiana
+C0909,Retail,R2,Bihar,Patna
+C0910,Retail,R4,Karnataka,Bengaluru
+C0911,Retail,R4,Telangana,Hyderabad
+C0912,Wholesale,R3,Delhi,Delhi
+C0913,Wholesale,R4,Kerala,Kochi
+C0914,Wholesale,R1,Maharashtra,Mumbai
+C0915,Corporate,R4,Karnataka,Bengaluru
+C0916,Corporate,R3,Punjab,Ludhiana
+C0917,Retail,R2,Bihar,Patna
+C0918,Retail,R3,Delhi,Delhi
+C0919,Retail,R2,West Bengal,Kolkata
+C0920,Retail,R2,Jharkhand,Ranchi
+C0921,Retail,R2,Jharkhand,Ranchi
+C0922,Retail,R2,West Bengal,Kolkata
+C0923,Retail,R2,West Bengal,Kolkata
+C0924,Retail,R1,Gujarat,Surat
+C0925,Retail,R2,West Bengal,Kolkata
+C0926,Wholesale,R2,West Bengal,Kolkata
+C0927,Corporate,R4,Kerala,Kochi
+C0928,Retail,R4,Karnataka,Bengaluru
+C0929,Retail,R4,Karnataka,Bengaluru
+C0930,Retail,R3,Delhi,Delhi
+C0931,Corporate,R3,Punjab,Ludhiana
+C0932,Wholesale,R2,West Bengal,Kolkata
+C0933,Corporate,R4,Karnataka,Bengaluru
+C0934,Retail,R1,Maharashtra,Mumbai
+C0935,Retail,R4,Kerala,Kochi
+C0936,Retail,R2,West Bengal,Kolkata
+C0937,Retail,R2,Odisha,Bhubaneswar
+C0938,Retail,R3,Haryana,Gurugram
+C0939,Wholesale,R3,Haryana,Gurugram
+C0940,Retail,R4,Tamil Nadu,Chennai
+C0941,Corporate,R2,Jharkhand,Ranchi
+C0942,Retail,R2,Odisha,Bhubaneswar
+C0943,Retail,R3,Punjab,Ludhiana
+C0944,Retail,R3,Punjab,Ludhiana
+C0945,Corporate,R2,Bihar,Patna
+C0946,Retail,R2,Bihar,Patna
+C0947,Retail,R3,Delhi,Delhi
+C0948,Retail,R3,Punjab,Ludhiana
+C0949,Wholesale,R2,Bihar,Patna
+C0950,Retail,R3,Rajasthan,Jaipur
+C0951,Wholesale,R4,Telangana,Hyderabad
+C0952,Retail,R3,Punjab,Ludhiana
+C0953,Retail,R2,Odisha,Bhubaneswar
+C0954,Retail,R2,Jharkhand,Ranchi
+C0955,Retail,R4,Telangana,Hyderabad
+C0956,Wholesale,R1,Gujarat,Ahmedabad
+C0957,Retail,R4,Karnataka,Bengaluru
+C0958,Retail,R4,Kerala,Kochi
+C0959,Retail,R2,Odisha,Bhubaneswar
+C0960,Retail,R2,Jharkhand,Ranchi
+C0961,Retail,R2,West Bengal,Kolkata
+C0962,Retail,R4,Tamil Nadu,Chennai
+C0963,Retail,R1,Maharashtra,Mumbai
+C0964,Retail,R3,Delhi,Delhi
+C0965,Retail,R4,Telangana,Hyderabad
+C0966,Retail,R2,Bihar,Patna
+C0967,Retail,R1,Maharashtra,Mumbai
+C0968,Retail,R1,Maharashtra,Pune
+C0969,Wholesale,R3,Punjab,Ludhiana
+C0970,Corporate,R4,Kerala,Kochi
+C0971,Corporate,R4,Tamil Nadu,Chennai
+C0972,Retail,R1,Maharashtra,Mumbai
+C0973,Retail,R1,Gujarat,Ahmedabad
+C0974,Wholesale,R2,West Bengal,Kolkata
+C0975,Retail,R3,Rajasthan,Jaipur
+C0976,Retail,R1,Maharashtra,Mumbai
+C0977,Retail,R3,Punjab,Ludhiana
+C0978,Retail,R1,Gujarat,Ahmedabad
+C0979,Wholesale,R2,Odisha,Bhubaneswar
+C0980,Retail,R4,Karnataka,Bengaluru
+C0981,Retail,R3,Haryana,Gurugram
+C0982,Retail,R2,West Bengal,Kolkata
+C0983,Wholesale,R2,Bihar,Patna
+C0984,Retail,R1,Gujarat,Surat
+C0985,Retail,R2,West Bengal,Kolkata
+C0986,Retail,R3,Punjab,Ludhiana
+C0987,Wholesale,R2,Jharkhand,Ranchi
+C0988,Retail,R1,Gujarat,Surat
+C0989,Retail,R3,Delhi,Delhi
+C0990,Retail,R2,Jharkhand,Ranchi
+C0991,Retail,R1,Maharashtra,Mumbai
+C0992,Retail,R4,Tamil Nadu,Chennai
+C0993,Retail,R1,Gujarat,Ahmedabad
+C0994,Retail,R3,Rajasthan,Jaipur
+C0995,Retail,R1,Maharashtra,Pune
+C0996,Retail,R4,Karnataka,Bengaluru
+C0997,Retail,R4,Telangana,Hyderabad
+C0998,Retail,R1,Gujarat,Ahmedabad
+C0999,Retail,R2,Bihar,Patna
+C1000,Retail,R3,Rajasthan,Jaipur
+C1001,Retail,R3,Punjab,Ludhiana
+C1002,Retail,R4,Telangana,Hyderabad
+C1003,Retail,R2,Jharkhand,Ranchi
+C1004,Retail,R4,Telangana,Hyderabad
+C1005,Corporate,R1,Gujarat,Surat
+C1006,Retail,R2,Jharkhand,Ranchi
+C1007,Retail,R4,Tamil Nadu,Chennai
+C1008,Retail,R1,Gujarat,Surat
+C1009,Retail,R4,Telangana,Hyderabad
+C1010,Wholesale,R4,Karnataka,Bengaluru
+C1011,Retail,R2,Bihar,Patna
+C1012,Retail,R2,Odisha,Bhubaneswar
+C1013,Wholesale,R2,Odisha,Bhubaneswar
+C1014,Retail,R2,Jharkhand,Ranchi
+C1015,Corporate,R3,Punjab,Ludhiana
+C1016,Corporate,R4,Karnataka,Bengaluru
+C1017,Retail,R4,Telangana,Hyderabad
+C1018,Retail,R3,Rajasthan,Jaipur
+C1019,Retail,R4,Tamil Nadu,Chennai
+C1020,Retail,R2,West Bengal,Kolkata
+C1021,Corporate,R3,Delhi,Delhi
+C1022,Retail,R4,Kerala,Kochi
+C1023,Retail,R2,Jharkhand,Ranchi
+C1024,Retail,R1,Maharashtra,Mumbai
+C1025,Retail,R2,West Bengal,Kolkata
+C1026,Retail,R2,Odisha,Bhubaneswar
+C1027,Wholesale,R3,Delhi,Delhi
+C1028,Retail,R2,West Bengal,Kolkata
+C1029,Retail,R2,Odisha,Bhubaneswar
+C1030,Retail,R4,Tamil Nadu,Chennai
+C1031,Retail,R2,Bihar,Patna
+C1032,Retail,R4,Kerala,Kochi
+C1033,Wholesale,R2,Bihar,Patna
+C1034,Corporate,R4,Kerala,Kochi
+C1035,Retail,R3,Rajasthan,Jaipur
+C1036,Retail,R2,Odisha,Bhubaneswar
+C1037,Wholesale,R2,Odisha,Bhubaneswar
+C1038,Retail,R1,Gujarat,Ahmedabad
+C1039,Retail,R1,Maharashtra,Mumbai
+C1040,Retail,R1,Gujarat,Ahmedabad
+C1041,Wholesale,R2,Bihar,Patna
+C1042,Retail,R2,Bihar,Patna
+C1043,Retail,R2,Odisha,Bhubaneswar
+C1044,Wholesale,R1,Maharashtra,Pune
+C1045,Retail,R4,Karnataka,Bengaluru
+C1046,Retail,R3,Rajasthan,Jaipur
+C1047,Retail,R1,Gujarat,Ahmedabad
+C1048,Corporate,R3,Punjab,Ludhiana
+C1049,Retail,R1,Maharashtra,Pune
+C1050,Retail,R4,Karnataka,Bengaluru
+C1051,Corporate,R2,Odisha,Bhubaneswar
+C1052,Wholesale,R3,Punjab,Ludhiana
+C1053,Wholesale,R1,Maharashtra,Pune
+C1054,Retail,R4,Kerala,Kochi
+C1055,Retail,R1,Gujarat,Ahmedabad
+C1056,Wholesale,R4,Tamil Nadu,Chennai
+C1057,Retail,R4,Kerala,Kochi
+C1058,Retail,R3,Delhi,Delhi
+C1059,Retail,R4,Telangana,Hyderabad
+C1060,Wholesale,R4,Karnataka,Bengaluru
+C1061,Retail,R4,Telangana,Hyderabad
+C1062,Retail,R4,Tamil Nadu,Chennai
+C1063,Retail,R3,Rajasthan,Jaipur
+C1064,Retail,R1,Maharashtra,Mumbai
+C1065,Retail,R2,Jharkhand,Ranchi
+C1066,Retail,R4,Kerala,Kochi
+C1067,Retail,R4,Kerala,Kochi
+C1068,Wholesale,R2,Jharkhand,Ranchi
+C1069,Wholesale,R4,Telangana,Hyderabad
+C1070,Retail,R2,Odisha,Bhubaneswar
+C1071,Retail,R4,Kerala,Kochi
+C1072,Retail,R1,Maharashtra,Pune
+C1073,Retail,R1,Gujarat,Surat
+C1074,Retail,R1,Maharashtra,Pune
+C1075,Retail,R1,Maharashtra,Mumbai
+C1076,Retail,R3,Haryana,Gurugram
+C1077,Retail,R2,Odisha,Bhubaneswar
+C1078,Retail,R1,Gujarat,Surat
+C1079,Wholesale,R4,Tamil Nadu,Chennai
+C1080,Retail,R3,Delhi,Delhi
+C1081,Retail,R2,Bihar,Patna
+C1082,Retail,R2,Odisha,Bhubaneswar
+C1083,Retail,R4,Karnataka,Bengaluru
+C1084,Retail,R1,Maharashtra,Pune
+C1085,Corporate,R3,Delhi,Delhi
+C1086,Wholesale,R1,Gujarat,Surat
+C1087,Retail,R2,Bihar,Patna
+C1088,Wholesale,R2,Jharkhand,Ranchi
+C1089,Retail,R1,Gujarat,Surat
+C1090,Retail,R4,Kerala,Kochi
+C1091,Retail,R2,Odisha,Bhubaneswar
+C1092,Retail,R4,Tamil Nadu,Chennai
+C1093,Wholesale,R4,Telangana,Hyderabad
+C1094,Wholesale,R3,Rajasthan,Jaipur
+C1095,Retail,R3,Punjab,Ludhiana
+C1096,Corporate,R1,Maharashtra,Mumbai
+C1097,Wholesale,R4,Tamil Nadu,Chennai
+C1098,Retail,R3,Delhi,Delhi
+C1099,Retail,R3,Delhi,Delhi
+C1100,Corporate,R2,Odisha,Bhubaneswar
+C1101,Wholesale,R3,Punjab,Ludhiana
+C1102,Retail,R4,Tamil Nadu,Chennai
+C1103,Retail,R3,Punjab,Ludhiana
+C1104,Retail,R3,Punjab,Ludhiana
+C1105,Retail,R1,Gujarat,Surat
+C1106,Retail,R4,Kerala,Kochi
+C1107,Corporate,R3,Rajasthan,Jaipur
+C1108,Retail,R1,Maharashtra,Mumbai
+C1109,Retail,R2,West Bengal,Kolkata
+C1110,Retail,R3,Rajasthan,Jaipur
+C1111,Retail,R2,Bihar,Patna
+C1112,Retail,R1,Gujarat,Surat
+C1113,Retail,R2,Bihar,Patna
+C1114,Retail,R2,West Bengal,Kolkata
+C1115,Wholesale,R2,Jharkhand,Ranchi
+C1116,Retail,R4,Telangana,Hyderabad
+C1117,Retail,R2,Odisha,Bhubaneswar
+C1118,Corporate,R4,Karnataka,Bengaluru
+C1119,Retail,R4,Karnataka,Bengaluru
+C1120,Retail,R4,Telangana,Hyderabad
+C1121,Retail,R4,Telangana,Hyderabad
+C1122,Wholesale,R1,Maharashtra,Mumbai
+C1123,Retail,R1,Maharashtra,Mumbai
+C1124,Retail,R3,Haryana,Gurugram
+C1125,Retail,R2,Jharkhand,Ranchi
+C1126,Retail,R4,Tamil Nadu,Chennai
+C1127,Retail,R2,Jharkhand,Ranchi
+C1128,Retail,R4,Telangana,Hyderabad
+C1129,Corporate,R2,Bihar,Patna
+C1130,Retail,R3,Delhi,Delhi
+C1131,Retail,R3,Delhi,Delhi
+C1132,Retail,R1,Maharashtra,Mumbai
+C1133,Retail,R2,West Bengal,Kolkata
+C1134,Retail,R3,Rajasthan,Jaipur
+C1135,Retail,R1,Gujarat,Ahmedabad
+C1136,Retail,R2,Jharkhand,Ranchi
+C1137,Retail,R4,Kerala,Kochi
+C1138,Retail,R3,Rajasthan,Jaipur
+C1139,Corporate,R3,Rajasthan,Jaipur
+C1140,Retail,R4,Kerala,Kochi
+C1141,Corporate,R4,Karnataka,Bengaluru
+C1142,Wholesale,R3,Rajasthan,Jaipur
+C1143,Retail,R2,West Bengal,Kolkata
+C1144,Retail,R1,Gujarat,Surat
+C1145,Retail,R1,Maharashtra,Mumbai
+C1146,Corporate,R3,Rajasthan,Jaipur
+C1147,Retail,R4,Tamil Nadu,Chennai
+C1148,Retail,R2,West Bengal,Kolkata
+C1149,Corporate,R2,West Bengal,Kolkata
+C1150,Corporate,R4,Telangana,Hyderabad
+C1151,Retail,R2,Bihar,Patna
+C1152,Retail,R2,Jharkhand,Ranchi
+C1153,Retail,R2,Bihar,Patna
+C1154,Retail,R2,Bihar,Patna
+C1155,Retail,R3,Haryana,Gurugram
+C1156,Wholesale,R3,Rajasthan,Jaipur
+C1157,Retail,R1,Gujarat,Ahmedabad
+C1158,Retail,R4,Tamil Nadu,Chennai
+C1159,Retail,R2,Odisha,Bhubaneswar
+C1160,Retail,R2,Jharkhand,Ranchi
+C1161,Retail,R1,Maharashtra,Pune
+C1162,Retail,R2,West Bengal,Kolkata
+C1163,Wholesale,R2,Bihar,Patna
+C1164,Retail,R1,Maharashtra,Pune
+C1165,Retail,R1,Gujarat,Surat
+C1166,Retail,R4,Telangana,Hyderabad
+C1167,Wholesale,R4,Telangana,Hyderabad
+C1168,Corporate,R4,Karnataka,Bengaluru
+C1169,Retail,R3,Punjab,Ludhiana
+C1170,Retail,R4,Kerala,Kochi
+C1171,Wholesale,R4,Karnataka,Bengaluru
+C1172,Retail,R3,Haryana,Gurugram
+C1173,Retail,R3,Delhi,Delhi
+C1174,Retail,R1,Gujarat,Ahmedabad
+C1175,Corporate,R4,Tamil Nadu,Chennai
+C1176,Retail,R3,Rajasthan,Jaipur
+C1177,Retail,R1,Maharashtra,Pune
+C1178,Retail,R1,Gujarat,Surat
+C1179,Retail,R4,Kerala,Kochi
+C1180,Retail,R4,Tamil Nadu,Chennai
+C1181,Wholesale,R1,Maharashtra,Mumbai
+C1182,Retail,R2,Jharkhand,Ranchi
+C1183,Retail,R1,Maharashtra,Mumbai
+C1184,Retail,R4,Telangana,Hyderabad
+C1185,Retail,R2,Odisha,Bhubaneswar
+C1186,Retail,R1,Maharashtra,Mumbai
+C1187,Retail,R1,Gujarat,Surat
+C1188,Corporate,R2,Jharkhand,Ranchi
+C1189,Corporate,R2,Odisha,Bhubaneswar
+C1190,Wholesale,R3,Delhi,Delhi
+C1191,Wholesale,R2,West Bengal,Kolkata
+C1192,Retail,R4,Tamil Nadu,Chennai
+C1193,Retail,R3,Delhi,Delhi
+C1194,Retail,R1,Gujarat,Ahmedabad
+C1195,Wholesale,R3,Haryana,Gurugram
+C1196,Retail,R2,Jharkhand,Ranchi
+C1197,Retail,R3,Delhi,Delhi
+C1198,Retail,R3,Rajasthan,Jaipur
+C1199,Wholesale,R4,Karnataka,Bengaluru
+C1200,Retail,R4,Kerala,Kochi
+C1201,Retail,R2,Bihar,Patna
+C1202,Retail,R2,Jharkhand,Ranchi
+C1203,Retail,R2,West Bengal,Kolkata
+C1204,Corporate,R2,Jharkhand,Ranchi
+C1205,Retail,R1,Gujarat,Surat
+C1206,Retail,R2,Odisha,Bhubaneswar
+C1207,Corporate,R4,Karnataka,Bengaluru
+C1208,Retail,R2,Odisha,Bhubaneswar
+C1209,Retail,R1,Maharashtra,Mumbai
+C1210,Retail,R4,Tamil Nadu,Chennai
+C1211,Retail,R1,Maharashtra,Pune
+C1212,Retail,R3,Rajasthan,Jaipur
+C1213,Retail,R2,Bihar,Patna
+C1214,Retail,R4,Karnataka,Bengaluru
+C1215,Retail,R4,Karnataka,Bengaluru
+C1216,Retail,R2,West Bengal,Kolkata
+C1217,Retail,R4,Kerala,Kochi
+C1218,Retail,R2,Bihar,Patna
+C1219,Retail,R1,Gujarat,Ahmedabad
+C1220,Retail,R3,Haryana,Gurugram
+C1221,Retail,R4,Kerala,Kochi
+C1222,Retail,R3,Rajasthan,Jaipur
+C1223,Retail,R2,Odisha,Bhubaneswar
+C1224,Retail,R4,Tamil Nadu,Chennai
+C1225,Retail,R4,Karnataka,Bengaluru
+C1226,Wholesale,R2,Odisha,Bhubaneswar
+C1227,Corporate,R2,West Bengal,Kolkata
+C1228,Retail,R4,Kerala,Kochi
+C1229,Corporate,R2,Jharkhand,Ranchi
+C1230,Wholesale,R2,Odisha,Bhubaneswar
+C1231,Wholesale,R1,Maharashtra,Pune
+C1232,Retail,R3,Delhi,Delhi
+C1233,Retail,R1,Maharashtra,Pune
+C1234,Retail,R2,West Bengal,Kolkata
+C1235,Retail,R1,Gujarat,Surat
+C1236,Retail,R4,Tamil Nadu,Chennai
+C1237,Corporate,R3,Delhi,Delhi
+C1238,Wholesale,R1,Maharashtra,Mumbai
+C1239,Retail,R1,Maharashtra,Mumbai
+C1240,Corporate,R1,Maharashtra,Pune
+C1241,Retail,R3,Haryana,Gurugram
+C1242,Retail,R4,Karnataka,Bengaluru
+C1243,Wholesale,R1,Maharashtra,Pune
+C1244,Retail,R2,West Bengal,Kolkata
+C1245,Corporate,R4,Tamil Nadu,Chennai
+C1246,Retail,R2,Jharkhand,Ranchi
+C1247,Retail,R1,Maharashtra,Pune
+C1248,Retail,R3,Delhi,Delhi
+C1249,Retail,R3,Rajasthan,Jaipur
+C1250,Retail,R3,Delhi,Delhi
+C1251,Retail,R1,Gujarat,Surat
+C1252,Retail,R2,Odisha,Bhubaneswar
+C1253,Retail,R3,Rajasthan,Jaipur
+C1254,Retail,R2,Jharkhand,Ranchi
+C1255,Retail,R3,Delhi,Delhi
+C1256,Retail,R2,Odisha,Bhubaneswar
+C1257,Retail,R2,Jharkhand,Ranchi
+C1258,Retail,R4,Kerala,Kochi
+C1259,Retail,R2,West Bengal,Kolkata
+C1260,Retail,R3,Punjab,Ludhiana
+C1261,Retail,R4,Karnataka,Bengaluru
+C1262,Retail,R1,Maharashtra,Pune
+C1263,Retail,R1,Maharashtra,Mumbai
+C1264,Retail,R2,Bihar,Patna
+C1265,Corporate,R2,Jharkhand,Ranchi
+C1266,Retail,R2,Bihar,Patna
+C1267,Retail,R1,Gujarat,Ahmedabad
+C1268,Retail,R3,Delhi,Delhi
+C1269,Retail,R4,Karnataka,Bengaluru
+C1270,Retail,R2,Jharkhand,Ranchi
+C1271,Retail,R1,Gujarat,Surat
+C1272,Retail,R4,Telangana,Hyderabad
+C1273,Retail,R1,Maharashtra,Pune
+C1274,Retail,R1,Gujarat,Ahmedabad
+C1275,Corporate,R2,West Bengal,Kolkata
+C1276,Wholesale,R2,Bihar,Patna
+C1277,Retail,R3,Haryana,Gurugram
+C1278,Wholesale,R2,West Bengal,Kolkata
+C1279,Retail,R3,Delhi,Delhi
+C1280,Retail,R4,Tamil Nadu,Chennai
+C1281,Wholesale,R2,Jharkhand,Ranchi
+C1282,Retail,R3,Punjab,Ludhiana
+C1283,Retail,R1,Maharashtra,Pune
+C1284,Retail,R2,Bihar,Patna
+C1285,Wholesale,R1,Gujarat,Surat
+C1286,Wholesale,R4,Karnataka,Bengaluru
+C1287,Retail,R4,Telangana,Hyderabad
+C1288,Retail,R4,Tamil Nadu,Chennai
+C1289,Retail,R4,Karnataka,Bengaluru
+C1290,Corporate,R4,Telangana,Hyderabad
+C1291,Retail,R2,Jharkhand,Ranchi
+C1292,Retail,R2,West Bengal,Kolkata
+C1293,Wholesale,R1,Gujarat,Surat
+C1294,Retail,R3,Punjab,Ludhiana
+C1295,Retail,R2,West Bengal,Kolkata
+C1296,Retail,R4,Telangana,Hyderabad
+C1297,Retail,R2,Bihar,Patna
+C1298,Wholesale,R2,Bihar,Patna
+C1299,Retail,R4,Telangana,Hyderabad
+C1300,Retail,R4,Tamil Nadu,Chennai
+C1301,Retail,R1,Maharashtra,Mumbai
+C1302,Retail,R4,Telangana,Hyderabad
+C1303,Wholesale,R1,Gujarat,Ahmedabad
+C1304,Retail,R3,Delhi,Delhi
+C1305,Wholesale,R1,Maharashtra,Mumbai
+C1306,Wholesale,R3,Rajasthan,Jaipur
+C1307,Wholesale,R3,Haryana,Gurugram
+C1308,Wholesale,R4,Karnataka,Bengaluru
+C1309,Retail,R1,Gujarat,Ahmedabad
+C1310,Retail,R4,Karnataka,Bengaluru
+C1311,Retail,R4,Telangana,Hyderabad
+C1312,Retail,R3,Punjab,Ludhiana
+C1313,Corporate,R1,Gujarat,Ahmedabad
+C1314,Retail,R1,Gujarat,Ahmedabad
+C1315,Wholesale,R4,Tamil Nadu,Chennai
+C1316,Wholesale,R4,Telangana,Hyderabad
+C1317,Retail,R4,Telangana,Hyderabad
+C1318,Retail,R3,Delhi,Delhi
+C1319,Retail,R3,Delhi,Delhi
+C1320,Retail,R1,Maharashtra,Pune
+C1321,Retail,R2,Bihar,Patna
+C1322,Retail,R2,West Bengal,Kolkata
+C1323,Retail,R3,Punjab,Ludhiana
+C1324,Retail,R4,Telangana,Hyderabad
+C1325,Retail,R1,Maharashtra,Pune
+C1326,Wholesale,R2,West Bengal,Kolkata
+C1327,Wholesale,R4,Kerala,Kochi
+C1328,Retail,R2,West Bengal,Kolkata
+C1329,Retail,R4,Tamil Nadu,Chennai
+C1330,Wholesale,R1,Maharashtra,Mumbai
+C1331,Corporate,R3,Haryana,Gurugram
+C1332,Wholesale,R2,Odisha,Bhubaneswar
+C1333,Retail,R1,Maharashtra,Pune
+C1334,Retail,R1,Gujarat,Ahmedabad
+C1335,Retail,R3,Rajasthan,Jaipur
+C1336,Corporate,R2,West Bengal,Kolkata
+C1337,Retail,R4,Tamil Nadu,Chennai
+C1338,Corporate,R4,Telangana,Hyderabad
+C1339,Retail,R1,Gujarat,Ahmedabad
+C1340,Wholesale,R2,Odisha,Bhubaneswar
+C1341,Retail,R4,Kerala,Kochi
+C1342,Wholesale,R4,Telangana,Hyderabad
+C1343,Retail,R2,Odisha,Bhubaneswar
+C1344,Retail,R1,Gujarat,Ahmedabad
+C1345,Wholesale,R4,Telangana,Hyderabad
+C1346,Retail,R4,Kerala,Kochi
+C1347,Wholesale,R4,Telangana,Hyderabad
+C1348,Retail,R4,Telangana,Hyderabad
+C1349,Corporate,R3,Haryana,Gurugram
+C1350,Retail,R1,Maharashtra,Mumbai
+C1351,Retail,R1,Gujarat,Ahmedabad
+C1352,Retail,R3,Rajasthan,Jaipur
+C1353,Corporate,R1,Gujarat,Surat
+C1354,Retail,R3,Haryana,Gurugram
+C1355,Corporate,R3,Rajasthan,Jaipur
+C1356,Retail,R1,Maharashtra,Pune
+C1357,Retail,R2,Jharkhand,Ranchi
+C1358,Wholesale,R1,Gujarat,Surat
+C1359,Retail,R2,Odisha,Bhubaneswar
+C1360,Retail,R2,West Bengal,Kolkata
+C1361,Wholesale,R2,Bihar,Patna
+C1362,Retail,R4,Tamil Nadu,Chennai
+C1363,Retail,R4,Kerala,Kochi
+C1364,Retail,R4,Karnataka,Bengaluru
+C1365,Corporate,R4,Tamil Nadu,Chennai
+C1366,Retail,R1,Gujarat,Surat
+C1367,Retail,R3,Rajasthan,Jaipur
+C1368,Retail,R2,Jharkhand,Ranchi
+C1369,Wholesale,R2,Odisha,Bhubaneswar
+C1370,Retail,R1,Maharashtra,Mumbai
+C1371,Retail,R1,Maharashtra,Mumbai
+C1372,Retail,R3,Punjab,Ludhiana
+C1373,Retail,R3,Punjab,Ludhiana
+C1374,Retail,R4,Telangana,Hyderabad
+C1375,Retail,R3,Delhi,Delhi
+C1376,Retail,R2,Bihar,Patna
+C1377,Corporate,R4,Tamil Nadu,Chennai
+C1378,Retail,R4,Kerala,Kochi
+C1379,Retail,R4,Karnataka,Bengaluru
+C1380,Retail,R4,Tamil Nadu,Chennai
+C1381,Retail,R4,Karnataka,Bengaluru
+C1382,Retail,R2,West Bengal,Kolkata
+C1383,Retail,R2,West Bengal,Kolkata
+C1384,Retail,R4,Telangana,Hyderabad
+C1385,Retail,R2,West Bengal,Kolkata
+C1386,Retail,R4,Tamil Nadu,Chennai
+C1387,Retail,R1,Maharashtra,Mumbai
+C1388,Retail,R2,Jharkhand,Ranchi
+C1389,Wholesale,R2,Bihar,Patna
+C1390,Retail,R4,Tamil Nadu,Chennai
+C1391,Retail,R4,Karnataka,Bengaluru
+C1392,Wholesale,R2,West Bengal,Kolkata
+C1393,Retail,R3,Rajasthan,Jaipur
+C1394,Retail,R2,West Bengal,Kolkata
+C1395,Retail,R3,Rajasthan,Jaipur
+C1396,Retail,R1,Gujarat,Ahmedabad
+C1397,Corporate,R4,Tamil Nadu,Chennai
+C1398,Retail,R3,Punjab,Ludhiana
+C1399,Retail,R2,Jharkhand,Ranchi
+C1400,Retail,R1,Gujarat,Ahmedabad
+C1401,Corporate,R1,Gujarat,Surat
+C1402,Retail,R4,Telangana,Hyderabad
+C1403,Corporate,R2,Bihar,Patna
+C1404,Retail,R3,Haryana,Gurugram
+C1405,Retail,R2,Bihar,Patna
+C1406,Wholesale,R3,Haryana,Gurugram
+C1407,Wholesale,R1,Maharashtra,Mumbai
+C1408,Wholesale,R1,Maharashtra,Pune
+C1409,Corporate,R2,West Bengal,Kolkata
+C1410,Retail,R3,Punjab,Ludhiana
+C1411,Retail,R4,Telangana,Hyderabad
+C1412,Corporate,R2,West Bengal,Kolkata
+C1413,Retail,R1,Gujarat,Ahmedabad
+C1414,Wholesale,R3,Haryana,Gurugram
+C1415,Retail,R2,Odisha,Bhubaneswar
+C1416,Retail,R1,Maharashtra,Mumbai
+C1417,Retail,R3,Rajasthan,Jaipur
+C1418,Corporate,R3,Haryana,Gurugram
+C1419,Retail,R3,Delhi,Delhi
+C1420,Retail,R2,West Bengal,Kolkata
+C1421,Wholesale,R3,Haryana,Gurugram
+C1422,Retail,R4,Telangana,Hyderabad
+C1423,Retail,R3,Punjab,Ludhiana
+C1424,Retail,R4,Tamil Nadu,Chennai
+C1425,Retail,R4,Telangana,Hyderabad
+C1426,Wholesale,R1,Gujarat,Ahmedabad
+C1427,Retail,R3,Haryana,Gurugram
+C1428,Retail,R3,Delhi,Delhi
+C1429,Wholesale,R1,Maharashtra,Mumbai
+C1430,Retail,R3,Rajasthan,Jaipur
+C1431,Retail,R3,Haryana,Gurugram
+C1432,Retail,R2,West Bengal,Kolkata
+C1433,Retail,R1,Maharashtra,Mumbai
+C1434,Corporate,R1,Maharashtra,Mumbai
+C1435,Retail,R2,Odisha,Bhubaneswar
+C1436,Retail,R2,West Bengal,Kolkata
+C1437,Retail,R1,Maharashtra,Mumbai
+C1438,Retail,R2,Jharkhand,Ranchi
+C1439,Retail,R2,Odisha,Bhubaneswar
+C1440,Corporate,R2,Odisha,Bhubaneswar
+C1441,Wholesale,R4,Karnataka,Bengaluru
+C1442,Wholesale,R4,Tamil Nadu,Chennai
+C1443,Wholesale,R4,Tamil Nadu,Chennai
+C1444,Retail,R2,West Bengal,Kolkata
+C1445,Retail,R3,Rajasthan,Jaipur
+C1446,Retail,R2,Jharkhand,Ranchi
+C1447,Retail,R4,Karnataka,Bengaluru
+C1448,Retail,R2,Bihar,Patna
+C1449,Retail,R1,Gujarat,Ahmedabad
+C1450,Retail,R2,West Bengal,Kolkata
+C1451,Retail,R1,Maharashtra,Pune
+C1452,Retail,R3,Punjab,Ludhiana
+C1453,Retail,R1,Gujarat,Ahmedabad
+C1454,Corporate,R2,West Bengal,Kolkata
+C1455,Retail,R3,Punjab,Ludhiana
+C1456,Corporate,R1,Maharashtra,Pune
+C1457,Corporate,R4,Kerala,Kochi
+C1458,Retail,R2,Odisha,Bhubaneswar
+C1459,Retail,R4,Telangana,Hyderabad
+C1460,Wholesale,R3,Rajasthan,Jaipur
+C1461,Retail,R2,Jharkhand,Ranchi
+C1462,Retail,R3,Delhi,Delhi
+C1463,Retail,R2,Bihar,Patna
+C1464,Retail,R3,Punjab,Ludhiana
+C1465,Retail,R3,Rajasthan,Jaipur
+C1466,Corporate,R3,Rajasthan,Jaipur
+C1467,Retail,R2,Jharkhand,Ranchi
+C1468,Retail,R1,Maharashtra,Mumbai
+C1469,Retail,R4,Karnataka,Bengaluru
+C1470,Retail,R4,Karnataka,Bengaluru
+C1471,Retail,R3,Delhi,Delhi
+C1472,Retail,R4,Tamil Nadu,Chennai
+C1473,Retail,R4,Tamil Nadu,Chennai
+C1474,Retail,R1,Maharashtra,Mumbai
+C1475,Retail,R3,Punjab,Ludhiana
+C1476,Retail,R2,Bihar,Patna
+C1477,Corporate,R1,Maharashtra,Mumbai
+C1478,Corporate,R1,Maharashtra,Mumbai
+C1479,Retail,R2,West Bengal,Kolkata
+C1480,Corporate,R3,Rajasthan,Jaipur
+C1481,Retail,R4,Tamil Nadu,Chennai
+C1482,Retail,R1,Gujarat,Ahmedabad
+C1483,Retail,R3,Punjab,Ludhiana
+C1484,Retail,R4,Kerala,Kochi
+C1485,Retail,R4,Telangana,Hyderabad
+C1486,Retail,R4,Karnataka,Bengaluru
+C1487,Retail,R2,Odisha,Bhubaneswar
+C1488,Retail,R3,Rajasthan,Jaipur
+C1489,Retail,R3,Punjab,Ludhiana
+C1490,Retail,R1,Maharashtra,Pune
+C1491,Retail,R3,Punjab,Ludhiana
+C1492,Retail,R2,Jharkhand,Ranchi
+C1493,Retail,R4,Tamil Nadu,Chennai
+C1494,Retail,R2,Odisha,Bhubaneswar
+C1495,Retail,R1,Gujarat,Ahmedabad
+C1496,Retail,R2,Jharkhand,Ranchi
+C1497,Retail,R4,Karnataka,Bengaluru
+C1498,Retail,R2,West Bengal,Kolkata
+C1499,Wholesale,R2,Bihar,Patna
+C1500,Retail,R1,Maharashtra,Mumbai
+C1501,Retail,R4,Karnataka,Bengaluru
+C1502,Retail,R1,Maharashtra,Pune
+C1503,Retail,R2,Odisha,Bhubaneswar
+C1504,Corporate,R3,Delhi,Delhi
+C1505,Retail,R4,Tamil Nadu,Chennai
+C1506,Retail,R2,Jharkhand,Ranchi
+C1507,Retail,R3,Delhi,Delhi
+C1508,Retail,R3,Delhi,Delhi
+C1509,Retail,R2,Jharkhand,Ranchi
+C1510,Retail,R2,West Bengal,Kolkata
+C1511,Corporate,R1,Maharashtra,Pune
+C1512,Wholesale,R2,Odisha,Bhubaneswar
+C1513,Wholesale,R2,Jharkhand,Ranchi
+C1514,Retail,R3,Delhi,Delhi
+C1515,Retail,R2,Bihar,Patna
+C1516,Wholesale,R3,Punjab,Ludhiana
+C1517,Retail,R3,Delhi,Delhi
+C1518,Retail,R3,Punjab,Ludhiana
+C1519,Retail,R1,Gujarat,Ahmedabad
+C1520,Retail,R2,West Bengal,Kolkata
+C1521,Wholesale,R2,West Bengal,Kolkata
+C1522,Wholesale,R3,Rajasthan,Jaipur
+C1523,Retail,R1,Gujarat,Ahmedabad
+C1524,Retail,R4,Telangana,Hyderabad
+C1525,Retail,R2,Odisha,Bhubaneswar
+C1526,Corporate,R3,Punjab,Ludhiana
+C1527,Retail,R1,Maharashtra,Mumbai
+C1528,Retail,R3,Haryana,Gurugram
+C1529,Retail,R3,Punjab,Ludhiana
+C1530,Retail,R4,Karnataka,Bengaluru
+C1531,Wholesale,R1,Gujarat,Ahmedabad
+C1532,Retail,R3,Delhi,Delhi
+C1533,Retail,R2,West Bengal,Kolkata
+C1534,Retail,R2,Jharkhand,Ranchi
+C1535,Retail,R3,Haryana,Gurugram
+C1536,Wholesale,R4,Karnataka,Bengaluru
+C1537,Retail,R1,Maharashtra,Mumbai
+C1538,Retail,R4,Karnataka,Bengaluru
+C1539,Retail,R4,Karnataka,Bengaluru
+C1540,Retail,R4,Karnataka,Bengaluru
+C1541,Retail,R1,Gujarat,Surat
+C1542,Corporate,R3,Haryana,Gurugram
+C1543,Retail,R4,Telangana,Hyderabad
+C1544,Retail,R4,Tamil Nadu,Chennai
+C1545,Retail,R1,Gujarat,Surat
+C1546,Retail,R3,Haryana,Gurugram
+C1547,Retail,R3,Punjab,Ludhiana
+C1548,Retail,R4,Tamil Nadu,Chennai
+C1549,Retail,R3,Rajasthan,Jaipur
+C1550,Wholesale,R2,Bihar,Patna
+C1551,Wholesale,R3,Haryana,Gurugram
+C1552,Retail,R2,Bihar,Patna
+C1553,Retail,R1,Gujarat,Surat
+C1554,Retail,R4,Karnataka,Bengaluru
+C1555,Retail,R2,West Bengal,Kolkata
+C1556,Corporate,R1,Gujarat,Surat
+C1557,Retail,R3,Rajasthan,Jaipur
+C1558,Retail,R2,Jharkhand,Ranchi
+C1559,Retail,R3,Delhi,Delhi
+C1560,Retail,R4,Telangana,Hyderabad
+C1561,Retail,R2,Bihar,Patna
+C1562,Wholesale,R2,Odisha,Bhubaneswar
+C1563,Retail,R4,Kerala,Kochi
+C1564,Retail,R2,Odisha,Bhubaneswar
+C1565,Wholesale,R2,West Bengal,Kolkata
+C1566,Retail,R1,Gujarat,Surat
+C1567,Wholesale,R3,Rajasthan,Jaipur
+C1568,Retail,R2,Jharkhand,Ranchi
+C1569,Retail,R1,Gujarat,Surat
+C1570,Retail,R1,Maharashtra,Pune
+C1571,Retail,R2,Odisha,Bhubaneswar
+C1572,Retail,R1,Maharashtra,Mumbai
+C1573,Corporate,R1,Gujarat,Surat
+C1574,Corporate,R4,Kerala,Kochi
+C1575,Retail,R1,Gujarat,Ahmedabad
+C1576,Retail,R3,Punjab,Ludhiana
+C1577,Retail,R2,West Bengal,Kolkata
+C1578,Retail,R3,Punjab,Ludhiana
+C1579,Retail,R3,Delhi,Delhi
+C1580,Retail,R4,Karnataka,Bengaluru
+C1581,Retail,R4,Kerala,Kochi
+C1582,Corporate,R2,Odisha,Bhubaneswar
+C1583,Retail,R4,Tamil Nadu,Chennai
+C1584,Retail,R2,Jharkhand,Ranchi
+C1585,Retail,R2,West Bengal,Kolkata
+C1586,Retail,R3,Delhi,Delhi
+C1587,Wholesale,R3,Delhi,Delhi
+C1588,Corporate,R2,Bihar,Patna
+C1589,Corporate,R1,Maharashtra,Mumbai
+C1590,Retail,R3,Rajasthan,Jaipur
+C1591,Retail,R1,Maharashtra,Pune
+C1592,Retail,R1,Maharashtra,Mumbai
+C1593,Retail,R1,Gujarat,Ahmedabad
+C1594,Retail,R1,Gujarat,Surat
+C1595,Wholesale,R1,Gujarat,Ahmedabad
+C1596,Retail,R1,Gujarat,Ahmedabad
+C1597,Retail,R1,Gujarat,Ahmedabad
+C1598,Retail,R1,Maharashtra,Pune
+C1599,Retail,R1,Maharashtra,Pune
+C1600,Retail,R1,Gujarat,Surat
+C1601,Corporate,R1,Gujarat,Ahmedabad
+C1602,Retail,R1,Maharashtra,Mumbai
+C1603,Retail,R1,Gujarat,Ahmedabad
+C1604,Retail,R1,Maharashtra,Mumbai
+C1605,Retail,R1,Maharashtra,Mumbai
+C1606,Corporate,R1,Gujarat,Surat
+C1607,Retail,R1,Maharashtra,Mumbai
+C1608,Retail,R1,Gujarat,Ahmedabad
+C1609,Wholesale,R1,Maharashtra,Mumbai
+C1610,Retail,R1,Gujarat,Surat
+C1611,Retail,R1,Maharashtra,Mumbai
+C1612,Retail,R1,Maharashtra,Pune
+C1613,Retail,R1,Gujarat,Ahmedabad
+C1614,Retail,R1,Maharashtra,Pune
+C1615,Retail,R1,Maharashtra,Mumbai
+C1616,Retail,R1,Maharashtra,Mumbai
+C1617,Wholesale,R1,Gujarat,Ahmedabad
+C1618,Retail,R1,Maharashtra,Pune
+C1619,Corporate,R1,Maharashtra,Mumbai
+C1620,Wholesale,R1,Maharashtra,Pune
+C1621,Wholesale,R1,Gujarat,Ahmedabad
+C1622,Retail,R1,Gujarat,Surat
+C1623,Wholesale,R1,Maharashtra,Pune
+C1624,Retail,R1,Gujarat,Surat
+C1625,Wholesale,R1,Maharashtra,Pune
+C1626,Retail,R1,Gujarat,Surat
+C1627,Retail,R1,Maharashtra,Mumbai
+C1628,Wholesale,R1,Gujarat,Ahmedabad
+C1629,Retail,R1,Gujarat,Surat
+C1630,Retail,R1,Gujarat,Ahmedabad
+C1631,Retail,R1,Maharashtra,Mumbai
+C1632,Wholesale,R1,Maharashtra,Pune
+C1633,Retail,R1,Maharashtra,Pune
+C1634,Retail,R1,Maharashtra,Mumbai
+C1635,Retail,R1,Maharashtra,Mumbai
+C1636,Corporate,R1,Gujarat,Surat
+C1637,Retail,R1,Gujarat,Ahmedabad
+C1638,Corporate,R1,Maharashtra,Mumbai
+C1639,Wholesale,R1,Gujarat,Ahmedabad
+C1640,Retail,R1,Gujarat,Ahmedabad
+C1641,Corporate,R1,Gujarat,Surat
+C1642,Retail,R1,Gujarat,Ahmedabad
+C1643,Corporate,R1,Gujarat,Surat
+C1644,Retail,R1,Gujarat,Ahmedabad
+C1645,Wholesale,R1,Gujarat,Surat
+C1646,Retail,R1,Maharashtra,Mumbai
+C1647,Retail,R1,Maharashtra,Mumbai
+C1648,Retail,R1,Maharashtra,Mumbai
+C1649,Retail,R1,Gujarat,Ahmedabad
+C1650,Corporate,R1,Gujarat,Ahmedabad
+C1651,Retail,R1,Gujarat,Surat
+C1652,Wholesale,R1,Gujarat,Surat
+C1653,Wholesale,R1,Maharashtra,Pune
+C1654,Corporate,R1,Gujarat,Ahmedabad
+C1655,Wholesale,R1,Maharashtra,Mumbai
+C1656,Wholesale,R1,Gujarat,Surat
+C1657,Wholesale,R1,Gujarat,Ahmedabad
+C1658,Retail,R1,Maharashtra,Pune
+C1659,Retail,R1,Maharashtra,Pune
+C1660,Wholesale,R1,Gujarat,Ahmedabad
+C1661,Wholesale,R1,Gujarat,Surat
+C1662,Retail,R1,Gujarat,Surat
+C1663,Retail,R1,Maharashtra,Pune
+C1664,Retail,R1,Maharashtra,Pune
+C1665,Retail,R1,Maharashtra,Mumbai
+C1666,Corporate,R1,Gujarat,Ahmedabad
+C1667,Retail,R1,Gujarat,Surat
+C1668,Retail,R1,Gujarat,Ahmedabad
+C1669,Wholesale,R1,Maharashtra,Pune
+C1670,Retail,R1,Maharashtra,Mumbai
+C1671,Retail,R1,Gujarat,Surat
+C1672,Retail,R1,Gujarat,Ahmedabad
+C1673,Retail,R1,Gujarat,Surat
+C1674,Retail,R1,Maharashtra,Mumbai
+C1675,Corporate,R1,Maharashtra,Pune
+C1676,Retail,R1,Maharashtra,Pune
+C1677,Wholesale,R1,Maharashtra,Pune
+C1678,Retail,R1,Maharashtra,Pune
+C1679,Retail,R1,Maharashtra,Pune
+C1680,Wholesale,R1,Maharashtra,Mumbai
+C1681,Retail,R1,Gujarat,Surat
+C1682,Wholesale,R1,Maharashtra,Pune
+C1683,Retail,R1,Maharashtra,Mumbai
+C1684,Retail,R1,Gujarat,Surat
+C1685,Retail,R1,Maharashtra,Mumbai
+C1686,Wholesale,R1,Gujarat,Ahmedabad
+C1687,Corporate,R1,Gujarat,Ahmedabad
+C1688,Retail,R1,Gujarat,Ahmedabad
+C1689,Wholesale,R1,Gujarat,Ahmedabad
+C1690,Retail,R1,Maharashtra,Pune
+C1691,Corporate,R1,Gujarat,Ahmedabad
+C1692,Corporate,R1,Maharashtra,Pune
+C1693,Wholesale,R1,Gujarat,Ahmedabad
+C1694,Retail,R1,Maharashtra,Pune
+C1695,Retail,R1,Maharashtra,Pune
+C1696,Wholesale,R1,Gujarat,Ahmedabad
+C1697,Retail,R1,Gujarat,Surat
+C1698,Corporate,R1,Maharashtra,Pune
+C1699,Retail,R1,Gujarat,Surat
+C1700,Retail,R1,Gujarat,Surat
+C1701,Retail,R1,Maharashtra,Pune
+C1702,Retail,R1,Maharashtra,Pune
+C1703,Retail,R1,Gujarat,Surat
+C1704,Retail,R1,Gujarat,Ahmedabad
+C1705,Retail,R1,Maharashtra,Pune
+C1706,Retail,R1,Gujarat,Surat
+C1707,Retail,R1,Gujarat,Surat
+C1708,Retail,R1,Maharashtra,Mumbai
+C1709,Wholesale,R1,Gujarat,Surat
+C1710,Wholesale,R1,Gujarat,Surat
+C1711,Corporate,R1,Gujarat,Surat
+C1712,Retail,R1,Gujarat,Surat
+C1713,Retail,R1,Gujarat,Surat
+C1714,Retail,R1,Maharashtra,Pune
+C1715,Retail,R1,Gujarat,Surat
+C1716,Retail,R1,Maharashtra,Pune
+C1717,Retail,R1,Gujarat,Surat
+C1718,Retail,R1,Maharashtra,Mumbai
+C1719,Retail,R1,Gujarat,Ahmedabad
+C1720,Retail,R1,Maharashtra,Pune
+C1721,Corporate,R1,Gujarat,Ahmedabad
+C1722,Wholesale,R1,Gujarat,Surat
+C1723,Wholesale,R1,Maharashtra,Pune
+C1724,Retail,R1,Gujarat,Ahmedabad
+C1725,Retail,R1,Gujarat,Ahmedabad
+C1726,Corporate,R1,Gujarat,Surat
+C1727,Wholesale,R1,Maharashtra,Pune
+C1728,Retail,R1,Maharashtra,Pune
+C1729,Retail,R1,Gujarat,Ahmedabad
+C1730,Retail,R1,Gujarat,Surat
+C1731,Corporate,R1,Gujarat,Ahmedabad
+C1732,Retail,R1,Gujarat,Ahmedabad
+C1733,Retail,R1,Gujarat,Surat
+C1734,Retail,R1,Maharashtra,Pune
+C1735,Retail,R1,Maharashtra,Pune
+C1736,Corporate,R1,Maharashtra,Mumbai
+C1737,Retail,R1,Gujarat,Surat
+C1738,Retail,R1,Maharashtra,Mumbai
+C1739,Retail,R1,Gujarat,Surat
+C1740,Wholesale,R1,Maharashtra,Mumbai
+C1741,Corporate,R1,Gujarat,Ahmedabad
+C1742,Wholesale,R1,Gujarat,Ahmedabad
+C1743,Wholesale,R1,Gujarat,Ahmedabad
+C1744,Retail,R1,Gujarat,Surat
+C1745,Retail,R1,Gujarat,Ahmedabad
+C1746,Retail,R1,Maharashtra,Mumbai
+C1747,Retail,R1,Maharashtra,Pune
+C1748,Retail,R1,Gujarat,Ahmedabad
+C1749,Retail,R1,Gujarat,Ahmedabad
+C1750,Retail,R1,Maharashtra,Pune
+C1751,Retail,R1,Maharashtra,Mumbai
+C1752,Retail,R1,Maharashtra,Mumbai
+C1753,Retail,R1,Gujarat,Surat
+C1754,Retail,R1,Maharashtra,Mumbai
+C1755,Corporate,R1,Gujarat,Ahmedabad
+C1756,Retail,R1,Gujarat,Surat
+C1757,Retail,R1,Gujarat,Surat
+C1758,Retail,R1,Maharashtra,Pune
+C1759,Retail,R1,Maharashtra,Pune
+C1760,Retail,R1,Gujarat,Ahmedabad
+C1761,Retail,R1,Gujarat,Ahmedabad
+C1762,Wholesale,R1,Gujarat,Ahmedabad
+C1763,Retail,R1,Gujarat,Surat
+C1764,Wholesale,R1,Gujarat,Surat
+C1765,Wholesale,R1,Gujarat,Ahmedabad
+C1766,Corporate,R1,Maharashtra,Pune
+C1767,Wholesale,R1,Gujarat,Ahmedabad
+C1768,Retail,R1,Gujarat,Ahmedabad
+C1769,Retail,R1,Maharashtra,Pune
+C1770,Retail,R1,Maharashtra,Pune
+C1771,Retail,R3,Rajasthan,Jaipur
+C1772,Corporate,R2,Bihar,Patna
+C1773,Retail,R3,Haryana,Gurugram
+C1774,Retail,R3,Delhi,Delhi
+C1775,Retail,R2,Bihar,Patna
+C1776,Retail,R2,West Bengal,Kolkata
+C1777,Retail,R3,Punjab,Ludhiana
+C1778,Retail,R3,Rajasthan,Jaipur
+C1779,Wholesale,R3,Rajasthan,Jaipur
+C1780,Retail,R4,Tamil Nadu,Chennai
+C1781,Retail,R2,West Bengal,Kolkata
+C1782,Retail,R4,Karnataka,Bengaluru
+C1783,Corporate,R2,Jharkhand,Ranchi
+C1784,Retail,R3,Punjab,Ludhiana
+C1785,Wholesale,R2,Bihar,Patna
+C1786,Retail,R2,Odisha,Bhubaneswar
+C1787,Retail,R4,Telangana,Hyderabad
+C1788,Corporate,R2,Bihar,Patna
+C1789,Retail,R3,Punjab,Ludhiana
+C1790,Retail,R2,Jharkhand,Ranchi
+C1791,Retail,R3,Haryana,Gurugram
+C1792,Retail,R3,Delhi,Delhi
+C1793,Retail,R3,Rajasthan,Jaipur
+C1794,Retail,R3,Delhi,Delhi
+C1795,Retail,R2,West Bengal,Kolkata
+C1796,Retail,R3,Punjab,Ludhiana
+C1797,Corporate,R3,Punjab,Ludhiana
+C1798,Retail,R4,Telangana,Hyderabad
+C1799,Retail,R4,Kerala,Kochi
+C1800,Retail,R2,West Bengal,Kolkata
+C1801,Wholesale,R2,Bihar,Patna
+C1802,Retail,R2,Jharkhand,Ranchi
+C1803,Retail,R2,Odisha,Bhubaneswar
+C1804,Retail,R4,Karnataka,Bengaluru
+C1805,Retail,R4,Kerala,Kochi
+C1806,Retail,R2,Jharkhand,Ranchi
+C1807,Retail,R2,Odisha,Bhubaneswar
+C1808,Retail,R2,Jharkhand,Ranchi
+C1809,Retail,R3,Haryana,Gurugram
+C1810,Wholesale,R2,Odisha,Bhubaneswar
+C1811,Corporate,R3,Haryana,Gurugram
+C1812,Wholesale,R4,Karnataka,Bengaluru
+C1813,Corporate,R4,Kerala,Kochi
+C1814,Retail,R4,Kerala,Kochi
+C1815,Wholesale,R2,Bihar,Patna
+C1816,Retail,R4,Karnataka,Bengaluru
+C1817,Wholesale,R4,Karnataka,Bengaluru
+C1818,Retail,R4,Tamil Nadu,Chennai
+C1819,Retail,R2,West Bengal,Kolkata
+C1820,Retail,R4,Karnataka,Bengaluru
+C1821,Corporate,R4,Karnataka,Bengaluru
+C1822,Wholesale,R3,Rajasthan,Jaipur
+C1823,Retail,R4,Telangana,Hyderabad
+C1824,Retail,R2,Jharkhand,Ranchi
+C1825,Wholesale,R2,Bihar,Patna
+C1826,Corporate,R2,West Bengal,Kolkata
+C1827,Wholesale,R2,Bihar,Patna
+C1828,Retail,R2,Odisha,Bhubaneswar
+C1829,Retail,R2,Bihar,Patna
+C1830,Retail,R2,Odisha,Bhubaneswar
+C1831,Retail,R3,Punjab,Ludhiana
+C1832,Retail,R2,Odisha,Bhubaneswar
+C1833,Retail,R3,Punjab,Ludhiana
+C1834,Corporate,R3,Punjab,Ludhiana
+C1835,Retail,R4,Telangana,Hyderabad
+C1836,Retail,R2,West Bengal,Kolkata
+C1837,Retail,R2,Jharkhand,Ranchi
+C1838,Wholesale,R4,Telangana,Hyderabad
+C1839,Wholesale,R4,Tamil Nadu,Chennai
+C1840,Retail,R3,Punjab,Ludhiana
+C1841,Retail,R3,Punjab,Ludhiana
+C1842,Retail,R4,Telangana,Hyderabad
+C1843,Retail,R3,Haryana,Gurugram
+C1844,Wholesale,R3,Punjab,Ludhiana
+C1845,Retail,R3,Haryana,Gurugram
+C1846,Wholesale,R3,Rajasthan,Jaipur
+C1847,Retail,R2,Bihar,Patna
+C1848,Retail,R3,Rajasthan,Jaipur
+C1849,Wholesale,R2,Odisha,Bhubaneswar
+C1850,Retail,R3,Rajasthan,Jaipur
+C1851,Retail,R4,Karnataka,Bengaluru
+C1852,Wholesale,R2,Odisha,Bhubaneswar
+C1853,Wholesale,R3,Rajasthan,Jaipur
+C1854,Corporate,R3,Delhi,Delhi
+C1855,Retail,R4,Telangana,Hyderabad
+C1856,Retail,R4,Telangana,Hyderabad
+C1857,Retail,R2,Jharkhand,Ranchi
+C1858,Wholesale,R3,Punjab,Ludhiana
+C1859,Wholesale,R3,Delhi,Delhi
+C1860,Retail,R1,Maharashtra,Pune
+C1861,Retail,R1,Gujarat,Ahmedabad
+C1862,Retail,R1,Maharashtra,Mumbai
+C1863,Retail,R2,Bihar,Patna
+C1864,Corporate,R4,Tamil Nadu,Chennai
+C1865,Retail,R3,Haryana,Gurugram
+C1866,Retail,R3,Punjab,Ludhiana
+C1867,Retail,R3,Punjab,Ludhiana
+C1868,Wholesale,R4,Karnataka,Bengaluru
+C1869,Retail,R3,Rajasthan,Jaipur
+C1870,Retail,R2,Bihar,Patna
+C1871,Corporate,R3,Punjab,Ludhiana
+C1872,Retail,R3,Delhi,Delhi
+C1873,Retail,R1,Maharashtra,Mumbai
+C1874,Retail,R1,Maharashtra,Pune
+C1875,Retail,R1,Maharashtra,Mumbai
+C1876,Wholesale,R4,Karnataka,Bengaluru
+C1877,Retail,R3,Punjab,Ludhiana
+C1878,Corporate,R3,Punjab,Ludhiana
+C1879,Retail,R4,Kerala,Kochi
+C1880,Retail,R3,Haryana,Gurugram
+C1881,Retail,R2,West Bengal,Kolkata
+C1882,Retail,R2,Odisha,Bhubaneswar
+C1883,Wholesale,R3,Haryana,Gurugram
+C1884,Retail,R1,Maharashtra,Pune
+C1885,Retail,R2,West Bengal,Kolkata
+C1886,Retail,R1,Maharashtra,Pune
+C1887,Retail,R2,Odisha,Bhubaneswar
+C1888,Wholesale,R4,Karnataka,Bengaluru
+C1889,Retail,R4,Telangana,Hyderabad
+C1890,Wholesale,R4,Kerala,Kochi
+C1891,Corporate,R2,Jharkhand,Ranchi
+C1892,Retail,R3,Punjab,Ludhiana
+C1893,Retail,R2,West Bengal,Kolkata
+C1894,Retail,R3,Delhi,Delhi
+C1895,Retail,R3,Delhi,Delhi
+C1896,Wholesale,R3,Haryana,Gurugram
+C1897,Retail,R1,Gujarat,Ahmedabad
+C1898,Retail,R3,Rajasthan,Jaipur
+C1899,Wholesale,R3,Haryana,Gurugram
+C1900,Wholesale,R1,Maharashtra,Pune
+C1901,Retail,R2,Bihar,Patna
+C1902,Retail,R4,Karnataka,Bengaluru
+C1903,Retail,R1,Maharashtra,Pune
+C1904,Retail,R4,Kerala,Kochi
+C1905,Wholesale,R4,Kerala,Kochi
+C1906,Retail,R2,Odisha,Bhubaneswar
+C1907,Retail,R1,Gujarat,Ahmedabad
+C1908,Retail,R4,Tamil Nadu,Chennai
+C1909,Retail,R1,Maharashtra,Mumbai
+C1910,Retail,R4,Kerala,Kochi
+C1911,Retail,R4,Tamil Nadu,Chennai
+C1912,Retail,R2,Odisha,Bhubaneswar
+C1913,Retail,R2,Jharkhand,Ranchi
+C1914,Retail,R3,Punjab,Ludhiana
+C1915,Wholesale,R3,Punjab,Ludhiana
+C1916,Retail,R1,Gujarat,Ahmedabad
+C1917,Corporate,R2,Jharkhand,Ranchi
+C1918,Corporate,R4,Telangana,Hyderabad
+C1919,Retail,R2,Bihar,Patna
+C1920,Retail,R1,Maharashtra,Mumbai
+C1921,Retail,R2,West Bengal,Kolkata
+C1922,Retail,R1,Gujarat,Ahmedabad
+C1923,Corporate,R1,Gujarat,Surat
+C1924,Retail,R3,Punjab,Ludhiana
+C1925,Retail,R4,Telangana,Hyderabad
+C1926,Retail,R2,Odisha,Bhubaneswar
+C1927,Retail,R1,Maharashtra,Mumbai
+C1928,Retail,R1,Maharashtra,Mumbai
+C1929,Retail,R2,Bihar,Patna
+C1930,Retail,R3,Punjab,Ludhiana
+C1931,Retail,R2,Bihar,Patna
+C1932,Corporate,R4,Telangana,Hyderabad
+C1933,Wholesale,R2,Jharkhand,Ranchi
+C1934,Retail,R1,Maharashtra,Mumbai
+C1935,Retail,R4,Kerala,Kochi
+C1936,Retail,R2,Jharkhand,Ranchi
+C1937,Retail,R2,Odisha,Bhubaneswar
+C1938,Retail,R1,Gujarat,Surat
+C1939,Corporate,R3,Rajasthan,Jaipur
+C1940,Retail,R4,Telangana,Hyderabad
+C1941,Retail,R1,Maharashtra,Pune
+C1942,Retail,R1,Maharashtra,Pune
+C1943,Retail,R3,Rajasthan,Jaipur
+C1944,Retail,R1,Gujarat,Ahmedabad
+C1945,Retail,R4,Tamil Nadu,Chennai
+C1946,Corporate,R4,Telangana,Hyderabad
+C1947,Retail,R1,Gujarat,Ahmedabad
+C1948,Corporate,R4,Telangana,Hyderabad
+C1949,Retail,R1,Gujarat,Ahmedabad
+C1950,Corporate,R1,Maharashtra,Mumbai
+C1951,Retail,R4,Karnataka,Bengaluru
+C1952,Retail,R3,Rajasthan,Jaipur
+C1953,Retail,R2,Bihar,Patna
+C1954,Corporate,R3,Haryana,Gurugram
+C1955,Retail,R2,Jharkhand,Ranchi
+C1956,Wholesale,R3,Delhi,Delhi
+C1957,Retail,R2,West Bengal,Kolkata
+C1958,Retail,R2,Bihar,Patna
+C1959,Retail,R1,Maharashtra,Mumbai
+C1960,Retail,R3,Punjab,Ludhiana
+C1961,Retail,R2,Odisha,Bhubaneswar
+C1962,Wholesale,R1,Gujarat,Surat
+C1963,Retail,R4,Tamil Nadu,Chennai
+C1964,Retail,R2,West Bengal,Kolkata
+C1965,Retail,R2,West Bengal,Kolkata
+C1966,Retail,R1,Gujarat,Surat
+C1967,Retail,R1,Gujarat,Surat
+C1968,Wholesale,R1,Gujarat,Ahmedabad
+C1969,Retail,R2,West Bengal,Kolkata
+C1970,Retail,R1,Gujarat,Surat
+C1971,Retail,R2,Odisha,Bhubaneswar
+C1972,Retail,R2,West Bengal,Kolkata
+C1973,Retail,R2,West Bengal,Kolkata
+C1974,Retail,R3,Punjab,Ludhiana
+C1975,Retail,R4,Tamil Nadu,Chennai
+C1976,Retail,R2,Bihar,Patna
+C1977,Wholesale,R3,Punjab,Ludhiana
+C1978,Retail,R3,Rajasthan,Jaipur
+C1979,Retail,R2,Odisha,Bhubaneswar
+C1980,Retail,R3,Rajasthan,Jaipur
+C1981,Retail,R3,Rajasthan,Jaipur
+C1982,Retail,R1,Gujarat,Surat
+C1983,Retail,R1,Maharashtra,Pune
+C1984,Wholesale,R3,Rajasthan,Jaipur
+C1985,Wholesale,R2,West Bengal,Kolkata
+C1986,Corporate,R2,Bihar,Patna
+C1987,Wholesale,R1,Maharashtra,Mumbai
+C1988,Retail,R2,West Bengal,Kolkata
+C1989,Retail,R4,Kerala,Kochi
+C1990,Retail,R2,Jharkhand,Ranchi
+C1991,Corporate,R1,Gujarat,Ahmedabad
+C1992,Retail,R4,Karnataka,Bengaluru
+C1993,Retail,R2,Odisha,Bhubaneswar
+C1994,Retail,R3,Punjab,Ludhiana
+C1995,Retail,R3,Rajasthan,Jaipur
+C1996,Retail,R4,Kerala,Kochi
+C1997,Retail,R2,West Bengal,Kolkata
+C1998,Retail,R2,Jharkhand,Ranchi
+C1999,Retail,R1,Gujarat,Surat
+C2000,Retail,R2,Jharkhand,Ranchi
